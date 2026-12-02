@@ -878,7 +878,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.21: Magic E: i-e (тетрадь стр.58–60) — (b) закрепление"
+      "Phonics: ch · sh · th (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -912,7 +912,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.22: Magic E: o-e·u-e (тетрадь стр.61–63) — (a) первое знакомство"
+      "Phonics: ch · sh · th (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -946,7 +946,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.22: Magic E: o-e·u-e (тетрадь стр.61–63) — (b) закрепление"
+      "Phonics: ou (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -980,7 +980,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.23: Magic E: повторение (тетрадь стр.64–65) — (a) первое знакомство"
+      "Phonics: ou (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1014,7 +1014,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.23: Magic E: повторение (тетрадь стр.64–65) — (b) закрепление"
+      "Phonics: oi (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1048,7 +1048,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — (a) первое знакомство"
+      "Phonics: oi (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1082,7 +1082,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — (b) закрепление"
+      "Phonics: er · ar (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1116,7 +1116,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — (a) первое знакомство"
+      "Phonics: er · ar (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1150,7 +1150,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — (b) закрепление"
+      "Phonics: y = /и/ (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1184,7 +1184,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — (a) первое знакомство"
+      "Phonics: y = /и/ (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1218,7 +1218,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — (b) закрепление"
+      "Phonics: a-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1252,7 +1252,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — (a) первое знакомство"
+      "Phonics: a-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1286,7 +1286,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — (b) закрепление"
+      "Phonics: i-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1320,7 +1320,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — (a) первое знакомство"
+      "Phonics: i-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1354,7 +1354,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — (b) закрепление"
+      "Phonics: o-e · u-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1388,7 +1388,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — (a) первое знакомство"
+      "Phonics: o-e · u-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1422,7 +1422,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — (b) закрепление"
+      "Phonics: ay · oy (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1456,7 +1456,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — (a) первое знакомство"
+      "Phonics: ay · oy (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1490,7 +1490,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — (b) закрепление"
+      "Phonics: y = /ай/ · ea (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1524,7 +1524,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — (a) первое знакомство"
+      "Phonics: y = /ай/ · ea (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1558,7 +1558,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — (b) закрепление"
+      "Phonics: igh (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1592,7 +1592,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.13–14 (ai·oa·ie, ee·or), истории (тетрадь стр.33–38)"
+      "Phonics: igh (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1626,7 +1626,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.15–16 (ng·oo, ch·sh·th), истории (тетрадь стр.39–45)"
+      "Phonics: ow (оу) · ow (ау) (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1660,7 +1660,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.17–18 (ou·oi, ue·er·ar), истории (тетрадь стр.46–51)"
+      "Phonics: ow (оу) · ow (ау) (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1694,7 +1694,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: диктант диграфов (Часть 2, ур.13–18)"
+      "Phonics: ir · ur (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -1728,7 +1728,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — Magic E ур.19–20 (тетрадь стр.53–57)"
+      "Phonics: ir · ur (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -1762,7 +1762,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — Magic E ур.21–22 (тетрадь стр.58–63)"
+      "Phonics: ew · aw · au (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1792,7 +1792,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — ур.23 + диктант Magic E (тетрадь стр.64–65)"
+      "Phonics: ew · aw · au (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1822,7 +1822,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — повторение"
+      "Phonics: soft c · soft g (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1852,7 +1852,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — повторение"
+      "Phonics: soft c · soft g (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1882,7 +1882,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — повторение"
+      "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1912,7 +1912,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — повторение"
+      "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1942,7 +1942,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — повторение"
+      "Phonics: al = /ол/ (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1972,7 +1972,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — повторение"
+      "Phonics: al = /ол/ (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -2002,7 +2002,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — повторение"
+      "Phonics · гласные: Краткий или долгий? (ладошка) — повторение одним уроком"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -2032,7 +2032,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — повторение"
+      "Phonics · гласные: /эй/ ai · ay · a-e — повторение одним уроком"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -2062,7 +2062,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 1 (тетрадь стр.7–29)"
+      "Phonics · гласные: /и/ ee · ea · e-e — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2092,7 +2092,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 2 (тетрадь стр.32–51)"
+      "Phonics · гласные: /ай/ ie · igh · y · i-e — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2122,7 +2122,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 3 (тетрадь стр.53–65)"
+      "Phonics · гласные: /оу/ oa · ow · o-e — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2152,7 +2152,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 4 (тетрадь стр.66–90)"
+      "Phonics · гласные: /ю/ ue · ew · u-e — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2182,7 +2182,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: итоговый диктант — звуки и диграфы (Части 1–2)"
+      "Phonics · гласные: /ау/ ou · ow — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2212,7 +2212,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: итоговый диктант — Magic E и написания (Части 3–4)"
+      "Phonics · гласные: /ой/ oi · oy — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2242,7 +2242,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: марафон tricky words — чтение и письмо (все части)"
+      "Phonics · гласные: /ё/ er · ir · ur — повторение одним уроком"
      ]
     ],
     "sec": "Unit 9 Day and night"
@@ -2272,7 +2272,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: финальное чтение на скорость — все звуки и написания"
+      "Phonics · гласные: /эа/ air · ear · are — повторение одним уроком"
      ]
     ],
     "sec": "FINAL TEST"
@@ -2302,7 +2302,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: Диплом Фоникс-героя (тетрадь стр.91)"
+      "Phonics: финальное чтение на скорость — все звуки и написания"
      ],
      [
       "Tricky words",
@@ -2336,7 +2336,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: Карта прогресса — финиш! (тетрадь стр.92)"
+      "Phonics: диплом и карта прогресса"
      ],
      [
       "Tricky words",
@@ -2370,7 +2370,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: праздник чтения — любимые истории тетради"
+      "Phonics: праздник чтения — любимые истории"
      ],
      [
       "Tricky words",
@@ -29088,7 +29088,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.21: Magic E: i-e (тетрадь стр.58–60) — (b) закрепление"
+      "Phonics: ch · sh · th (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29122,7 +29122,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.22: Magic E: o-e·u-e (тетрадь стр.61–63) — (a) первое знакомство"
+      "Phonics: ch · sh · th (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29156,7 +29156,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.22: Magic E: o-e·u-e (тетрадь стр.61–63) — (b) закрепление"
+      "Phonics: ou (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29190,7 +29190,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.23: Magic E: повторение (тетрадь стр.64–65) — (a) первое знакомство"
+      "Phonics: ou (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29224,7 +29224,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.23: Magic E: повторение (тетрадь стр.64–65) — (b) закрепление"
+      "Phonics: oi (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29258,7 +29258,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — (a) первое знакомство"
+      "Phonics: oi (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29292,7 +29292,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — (b) закрепление"
+      "Phonics: er · ar (Часть 2 · Диграфы) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29326,7 +29326,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — (a) первое знакомство"
+      "Phonics: er · ar (Часть 2 · Диграфы) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29360,7 +29360,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — (b) закрепление"
+      "Phonics: y = /и/ (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29394,7 +29394,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — (a) первое знакомство"
+      "Phonics: y = /и/ (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29428,7 +29428,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — (b) закрепление"
+      "Phonics: a-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29462,7 +29462,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — (a) первое знакомство"
+      "Phonics: a-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29496,7 +29496,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — (b) закрепление"
+      "Phonics: i-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29530,7 +29530,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — (a) первое знакомство"
+      "Phonics: i-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29564,7 +29564,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — (b) закрепление"
+      "Phonics: o-e · u-e (Часть 3 · Magic E) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29598,7 +29598,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — (a) первое знакомство"
+      "Phonics: o-e · u-e (Часть 3 · Magic E) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29632,7 +29632,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — (b) закрепление"
+      "Phonics: ay · oy (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29666,7 +29666,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — (a) первое знакомство"
+      "Phonics: ay · oy (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29700,7 +29700,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — (b) закрепление"
+      "Phonics: y = /ай/ · ea (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29734,7 +29734,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — (a) первое знакомство"
+      "Phonics: y = /ай/ · ea (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29764,7 +29764,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — (b) закрепление"
+      "Phonics: igh (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29798,7 +29798,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.13–14 (ai·oa·ie, ee·or), истории (тетрадь стр.33–38)"
+      "Phonics: igh (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29832,7 +29832,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.15–16 (ng·oo, ch·sh·th), истории (тетрадь стр.39–45)"
+      "Phonics: ow (оу) · ow (ау) (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29866,7 +29866,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 2 — ур.17–18 (ou·oi, ue·er·ar), истории (тетрадь стр.46–51)"
+      "Phonics: ow (оу) · ow (ау) (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29900,7 +29900,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: диктант диграфов (Часть 2, ур.13–18)"
+      "Phonics: ir · ur (Часть 4 · Разные написания) — (a) первое знакомство"
      ],
      [
       "Tricky words",
@@ -29934,7 +29934,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — Magic E ур.19–20 (тетрадь стр.53–57)"
+      "Phonics: ir · ur (Часть 4 · Разные написания) — (b) закрепление"
      ],
      [
       "Tricky words",
@@ -29968,7 +29968,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — Magic E ур.21–22 (тетрадь стр.58–63)"
+      "Phonics: ew · aw · au (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -29998,7 +29998,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: повторение Части 3 — ур.23 + диктант Magic E (тетрадь стр.64–65)"
+      "Phonics: ew · aw · au (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30028,7 +30028,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.24: /эй/ ai·ay·a-e (тетрадь стр.67–68) — повторение"
+      "Phonics: soft c · soft g (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30058,7 +30058,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.25: /и:/ ee·ea·e-e·y (тетрадь стр.69–71) — повторение"
+      "Phonics: soft c · soft g (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30088,7 +30088,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.26: /ай/ ie·igh·y·i-e (тетрадь стр.72–74) — повторение"
+      "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30118,7 +30118,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.27: /оу/ oa·ow·o-e (тетрадь стр.75–76) — повторение"
+      "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30148,7 +30148,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.28: /ю:/ ue·ew·u-e (тетрадь стр.77–78) — повторение"
+      "Phonics: al = /ол/ (Часть 4 · Разные написания) — (a) первое знакомство"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30178,7 +30178,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.29: /ау/ ou·ow + /ой/ oi·oy (тетрадь стр.79–82) — повторение"
+      "Phonics: al = /ол/ (Часть 4 · Разные написания) — (b) закрепление"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30208,7 +30208,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.30: /ё:/ er·ir·ur (тетрадь стр.83–85) — повторение"
+      "Phonics · гласные: Краткий или долгий? (ладошка) — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30238,7 +30238,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero ур.31: хитрые c·g·ph + air·ear·are (тетрадь стр.86–90) — повторение"
+      "Phonics · гласные: /эй/ ai · ay · a-e — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30264,7 +30264,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 1 (тетрадь стр.7–29)"
+      "Phonics · гласные: /и/ ee · ea · e-e — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30294,7 +30294,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 2 (тетрадь стр.32–51)"
+      "Phonics · гласные: /ай/ ie · igh · y · i-e — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30324,7 +30324,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 3 (тетрадь стр.53–65)"
+      "Phonics · гласные: /оу/ oa · ow · o-e — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30354,7 +30354,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: свободное чтение — истории Части 4 (тетрадь стр.66–90)"
+      "Phonics · гласные: /ю/ ue · ew · u-e — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 9 Bugs"
@@ -30384,7 +30384,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: итоговый диктант — звуки и диграфы (Части 1–2)"
+      "Phonics · гласные: /ау/ ou · ow — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 9 Bugs"
@@ -30414,7 +30414,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: итоговый диктант — Magic E и написания (Части 3–4)"
+      "Phonics · гласные: /ой/ oi · oy — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 9 Bugs"
@@ -30444,7 +30444,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: марафон tricky words — чтение и письмо (все части)"
+      "Phonics · гласные: /ё/ er · ir · ur — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 9 Bugs"
@@ -30474,7 +30474,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: финальное чтение на скорость — все звуки и написания"
+      "Phonics · гласные: /эа/ air · ear · are — повторение одним уроком"
      ]
     ],
     "sec": "Юнит 9 Bugs"
@@ -30504,7 +30504,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: Диплом Фоникс-героя (тетрадь стр.91)"
+      "Phonics: финальное чтение на скорость — все звуки и написания"
      ],
      [
       "Tricky words",
@@ -30538,7 +30538,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: Карта прогресса — финиш! (тетрадь стр.92)"
+      "Phonics: диплом и карта прогресса"
      ],
      [
       "Tricky words",
@@ -30572,7 +30572,7 @@ window.PROGRAMS = {
      ],
      [
       "Фокус Phonics Hero",
-      "Phonics Hero: праздник чтения — любимые истории тетради"
+      "Phonics: праздник чтения — любимые истории"
      ],
      [
       "Tricky words",
