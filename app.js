@@ -87,8 +87,20 @@ function lessonForGroup(g, date){
   if (g.since){ // группа стартовала позже: урок = номер занятия этой группы с даты старта (без каникул)
     const s = mkDate(g.since); if (date < s) return {status:"nolesson"};
     if (!g.days.some(x=>x.d===date.getDay())) return {status:"nolesson"};
-    let k=0; for (let d=new Date(s); d<=date; d.setDate(d.getDate()+1)) if (g.days.some(x=>x.d===d.getDay()) && !inHoliday(d)) k++;
-    const L = prog.lessons.find(x=>x.n===k);
+    // Сезонный блок (Christmas) идёт в свои календарные недели — на последних занятиях группы перед каникулами,
+    // а обычный счёт уроков по порядку его пропускает и после каникул продолжается с того же места (02.12.2026, Genki: декабрь = Christmas).
+    const isSeas = L => /^christmas/i.test(L.sec||"");
+    const seas = prog.lessons.filter(isSeas).sort((a,b)=>a.n-b.n), reg = prog.lessons.filter(L=>!isSeas(L)).sort((a,b)=>a.n-b.n);
+    let seasDates = [];
+    if (seas.length){
+      const a = weekRange(seas[0].week).start, b = weekRange(seas[seas.length-1].week).end, all = [];
+      for (let d=new Date(Math.max(a,s)); d<=b; d.setDate(d.getDate()+1)) if (g.days.some(x=>x.d===d.getDay()) && !inHoliday(d)) all.push(iso(d));
+      seasDates = all.slice(-seas.length);
+    }
+    const di = seasDates.indexOf(iso(date));
+    if (di>=0) return {status:"ok", lesson:seas[di], prog};
+    let k=0; for (let d=new Date(s); d<=date; d.setDate(d.getDate()+1)) if (g.days.some(x=>x.d===d.getDay()) && !inHoliday(d) && !seasDates.includes(iso(d))) k++;
+    const L = reg[k-1];
     return L ? {status:"ok", lesson:L, prog} : {status:"nolesson"};
   }
   const matched = prog.lessons.filter(L=>{ const r=weekRange(L.week); return date>=r.start && date<=r.end; });
