@@ -1,4 +1,6 @@
 // ── Speak&Smile Teaching Hub · прототип «сегодня» ──
+// Во встроенном окне (CRM) браузер может закрыть localStorage — тогда работаем без него, а не падаем (02.12.2026)
+try { localStorage.getItem("x"); } catch (e) { try { Object.defineProperty(window, "localStorage", { value: { getItem: () => null, setItem(){}, removeItem(){} } }); } catch (_) {} }
 // Расписание (нормализовано из «!расписание 226-27.xlsx»): одна группа = одна программа.
 // Дни недели: 1=Пн 2=Вт 3=Ср 4=Чт 5=Пт 6=Сб 0=Вс
 // Живой источник расписания (Google-таблица, gviz CSV). Если недоступен — берётся встроенное GROUPS_FALLBACK.
@@ -64,6 +66,10 @@ function startDate(){
   if (t < SCHOOL_START || t > YEAR_END) return new Date(2026,8,3); // 03.09.2026 (первый учебный день)
   return t;
 }
+// ── встроенный режим для CRM (02.12.2026): ?crm=1&g=<группа>&d=ГГГГ-ММ-ДД&t=ЧЧ:ММ — только карточка этого урока, сразу раскрытая ──
+const CRM = (()=>{ try{ const q=new URLSearchParams(location.search); if(q.get("crm")!=="1") return null;
+  const m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(q.get("d")||""); return { g:(q.get("g")||"").trim(), t:(q.get("t")||"").slice(0,5), date:m?new Date(+m[1],+m[2]-1,+m[3]):null }; }catch(e){ return null; } })();
+if (CRM){ document.documentElement.classList.add("crm"); if (CRM.date) current = CRM.date; }
 function inHoliday(d){ return d >= HOL_A && d <= HOL_B; }
 function mkDate(dm){ const [d,m]=dm.split(".").map(Number); const y=(m>=9)?2026:2027; return new Date(y,m-1,d); }
 // группа показывается только с даты старта (поле since, «ДД.ММ»); без него — весь год
@@ -432,6 +438,13 @@ function render(){
     .filter(Boolean)
     .filter(x=>matchF(x.g) && activeOn(x.g,current))
     .sort((a,b)=>a.t.localeCompare(b.t));
+  if (CRM){ // встроенный режим: одна группа, даже если урок перенесён на непривычный день
+    todays.length = 0;
+    const g = GROUPS.find(x=>x.name===CRM.g);
+    if (g) todays.push({g, t:(g.days.find(x=>x.d===wd)||{}).t || CRM.t || ""});
+    const r = g ? lessonForGroup(g, current) : null, L = r && r.status==="ok" ? r.lesson : null;
+    try{ parent.postMessage({ sshub:1, g:CRM.g, ok:!!L, n:L?L.n:0, type:L?(L.type||""):"", title:L?(L.title||""):"", sec:L?(L.sec||""):"", plan:L?!!planKeyFor(g.program,L):false }, "*"); }catch(e){}
+  }
 
   if (!todays.length){
     root.innerHTML = banner + fbar + `<div class="empty">${(fltTeacher||fltRoom)?"Под выбранный фильтр занятий нет.":"В этот день занятий нет."}</div>`;
@@ -481,7 +494,7 @@ function render(){
       ${body}
     </div>`;
   };
-  if (roomsMode){
+  if (roomsMode && !CRM){
     // временнáя сетка: 1 строка грида = 1 минута → параллельные уроки на одной линии
     const toMin = t => { const [h,m]=t.split(":").map(Number); return h*60+m; };
     const items = todays.map(x=>({ ...x, s:toMin(x.t), e:toMin(x.t)+(LESSON_MIN[x.g.program]||60) }));
@@ -532,6 +545,7 @@ function render(){
       c.closest(".card").classList.toggle("done", c.checked);
     });
   });
+  if (CRM) root.querySelectorAll(".card.ok").forEach(c=>c.classList.add("open"));
 }
 
 function weekRangeLabel(d){

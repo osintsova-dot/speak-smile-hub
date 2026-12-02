@@ -116,6 +116,10 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:0 12px 30px}
   .planpair{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 10px}
   .planpair .planbtn{margin:0;flex:1 1 46%}
   .planbtn.alt{background:var(--card,#fff);color:var(--p-ink,#4B278F);border:1.5px solid var(--line,#E7E1F2)}
+  /* встроенный режим для CRM: только карточка урока */
+  html.crm header, html.crm footer, html.crm .filters, html.crm .banner{display:none}
+  html.crm main{padding:10px 10px 30px}
+  html.crm .cardhead .arrow{display:none}
 </style>
 </head>
 <body>
@@ -157,9 +161,9 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:0 12px 30px}
   <iframe id="planframe" src="about:blank" title="План урока"></iframe>
 </div>
 
-<script src="data.js?v=140"></script>
-<script src="plans.js?v=140"></script>
-<script src="app.js?v=140"></script>
+<script src="data.js?v=141"></script>
+<script src="plans.js?v=141"></script>
+<script src="app.js?v=141"></script>
 <script>
 document.getElementById("planclose").addEventListener("click", closePlan);
 document.getElementById("planopen").addEventListener("click", ()=>{
