@@ -12652,7 +12652,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives of personality: active, creative, friendly, funny, helpful, kind, lazy, polite, popular, quiet"
+      "active · creative · friendly · funny · helpful · kind · lazy · polite · popular · quiet · award · volunteering · expedition · certificate · make a difference · make people laugh · work hard · be good at · at the moment · right now"
      ],
      [
       "Грамматика",
@@ -12678,7 +12678,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Personal details: address, age, email address, first language, first name, surname, mobile"
+      "personal details · first name · surname · age · first language · address · email address · mobile · home telephone · contact details · register · fill in · online form · pick up rubbish · skill · improve · at least · How do you spell…? · phone number · free time"
      ],
      [
       "Грамматика",
@@ -12704,7 +12704,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Geographical features: desert, forest, hill, lake, mountain, river, sea, valley, volcano"
+      "mountain · valley · hill · river · desert · forest · sea · volcano · lake · planet · earthquake · glacier · island · scientist · believe · hope · own · belong to · prefer · mean"
      ],
      [
       "Грамматика",
@@ -12730,7 +12730,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Animals: dolphin, elephant, giraffe, monkey, parrot, penguin, polar bear, snake, tiger, whale"
+      "dolphin · elephant · giraffe · monkey · parrot · penguin · polar bear · snake · tiger · whale · giant panda · bamboo · cub · weigh · look after · in the wild · adult · between · around · including"
      ],
      [
       "Грамматика",
@@ -12808,7 +12808,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ways of travelling: by bike / boat / coach / helicopter / motorbike / plane / scooter / ship / tram / underground, on foot"
+      "by bike · by boat · by coach · by helicopter · by motorbike · by plane · by scooter · by ship · by tram · by underground · on foot · go on holiday · flight · campsite · put up the tent · wallet · bus station · have a good time · last summer · arrive on time"
      ],
      [
       "Грамматика",
@@ -12834,7 +12834,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday vocabulary: guest, guidebook, luggage, map, receptionist, suitcase, tourist, visitor"
+      "guest · guidebook · luggage · map · receptionist · suitcase · tourist · visitor · sightseeing · crowded · postcard · street food · advice · delicious · room key · tourist information centre · book online · Yes, certainly · by the way · Have a good day"
      ],
      [
       "Грамматика",
@@ -12860,7 +12860,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Homes: balcony, ceiling, cooker, cupboard, entrance, first floor, garage, ground floor, lamp, sink, sofa"
+      "balcony · ceiling · cooker · cupboard · entrance · first floor · garage · ground floor · lamp · sink · sofa · lorry · modern · gate · move in · enough space · share a bedroom · was working · were looking at · bus stop"
      ],
      [
       "Грамматика",
@@ -12886,7 +12886,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives to describe homes: attractive, bright, comfortable, cosy, dark, light, peaceful, tiny, unusual, warm"
+      "attractive · bright · cold · comfortable · cool · cosy · dark · light · peaceful · tiny · unusual · warm · apartment · rock · roof · shape · in the middle of · look like · block · city centre"
      ],
      [
       "Грамматика",
@@ -12964,7 +12964,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School subjects: biology, chemistry, design and technology, drama, foreign languages, geography, history, ICT, maths, PE, physics, science"
+      "biology · chemistry · design and technology · drama · foreign languages · geography · history · ICT · maths · PE · physics · science · timetable · project · do well · do badly · more carefully · the most easily · study hard · efficiently"
      ],
      [
       "Грамматика",
@@ -12990,7 +12990,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Collocations с take: take an exam, take a photo, take a train, take medicine"
+      "take exams · take photos · take a train · take an umbrella · take medicine · take a subject · take the second turning · homeschooling · useful · boring · miss · model · I don't mind · at weekends · decide · experience · education · wear a uniform · world schooling · camper van"
      ],
      [
       "Грамматика",
@@ -13016,7 +13016,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Materials: cotton, glass, gold, leather, metal, paper, plastic, silver, wood, wool"
+      "cotton · glass · gold · leather · metal · paper · plastic · silver · wood · wool · made of · wooden · mine · yours · hers · ours · theirs · a friend of mine · borrow · lend"
      ],
      [
       "Грамматика",
@@ -13042,7 +13042,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives for describing objects: colourful, hard, heavy, large, lovely, pretty, round, smooth, soft, wooden"
+      "colourful · hard · heavy · large · little · lovely · old · pretty · round · small · smooth · soft · memory · blanket · blind · touch · make a noise · kick · square · attach a photo"
      ],
      [
       "Грамматика",
@@ -13120,7 +13120,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs с get: get back, get lost, get on, get to, get up"
+      "camping · diving · hiking · horse riding · kite surfing · mountain biking · paddle boarding · sailing · waterskiing · zip wiring · get back · get lost · get on · get to · get up · adventure holiday · next week · this weekend · this evening · during the holidays"
      ],
      [
       "Грамматика",
@@ -13146,7 +13146,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday activities: camping, diving, hiking, horse riding, kite surfing, mountain biking, paddle boarding, sailing, zip wiring · Снаряжение: backpack, first-aid kit, sleeping bag, torch, walking boots"
+      "backpack · walking boots · sleeping bag · torch · first-aid kit · waterproof trousers · trainers · wash bag · tent · compass · sun cream · snacks · kit list · foggy · How about…? · I'd prefer to · I'd love to · It's a shame · Never mind · What shall we do?"
      ],
      [
       "Грамматика",
@@ -13172,7 +13172,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Furniture and household appliances: air conditioning, barbecue, bin, bookcase, drawer, fridge, heating, lights, stairs, washing machine"
+      "air conditioning · barbecue · bin · bookcase · drawer · fridge · heating · lights · seat · stairs · washing machine · turn on · turn off · lock · front door · in the future · won't · might · may not · be able to"
      ],
      [
       "Грамматика",
@@ -13198,7 +13198,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words with two meanings: book, kind, letter, picture, ring, watch"
+      "letter · ring · picture · watch · book · time capsule · bury · astronaut · the moon · message · solar system · coin · grandchildren · prediction · too · also · as well · software · cloudy · raincoat"
      ],
      [
       "Грамматика",
@@ -13276,7 +13276,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports and activities (15): badminton, board game, card game, climbing, cricket, dance class, diving, fishing, fitness class, golf, karate, puzzle, skateboarding, skiing, video game"
+      "badminton · board game · card game · climbing · cricket · dance class · fishing · fitness class · golf · karate · puzzle · skateboarding · skiing · video game · membership card · beginner · equipment · mustn't · don't have to · had to"
      ],
      [
       "Грамматика",
@@ -13302,7 +13302,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports vocabulary: champion, fan, prize, professional, take part, tournament · Suffix -er: climber, runner, swimmer, photographer"
+      "take part · tournament · fan · prize · champion · professional · winner · photographer · runner · swimmer · eSports · competition · crowd · earn · a dream come true · chess · medal · I suppose so · That's true · I'm not sure"
      ],
      [
       "Грамматика",
@@ -13328,7 +13328,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "People: best friend, classmate, close friend, contact, member, neighbour, old friend, penfriend, relative"
+      "old friend · neighbour · close friend · member · contact · best friend · classmate · penfriend · relative · primary school · copy · expert · piece of advice · What should I do? · try to · decide to · forget to · get better at · Thank you for writing · pocket money"
      ],
      [
       "Грамматика",
@@ -13354,7 +13354,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Internet nouns and verbs: blog, download, link, menu, message board, post, save, search, site, upload, the web"
+      "the web · site · message board · link · blog · menu · record · search · post · upload · download · save · app · file · click on · type · share · be interested in · webcam · app developer"
      ],
      [
       "Грамматика",
@@ -13432,7 +13432,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a city: art gallery, cathedral, embassy, fountain, mosque, old town, palace, shopping area, skyscraper, sports centre, stadium, statue, temple"
+      "art gallery · cathedral · embassy · fountain · mosque · old town · palace · shopping area · skyscraper · stadium · statue · temple · sports centre · bridge · capital city · be famous for · both · another · other · monument"
      ],
      [
       "Грамматика",
@@ -13458,7 +13458,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Uncountable nouns: electricity, furniture, homework, information, jewellery, luggage, money, news, staff, traffic, wildlife"
+      "electricity · furniture · food · homework · information · jewellery · money · news · staff · traffic · wildlife · necklace · battery · shop assistant · discount · Do you mind if…? · Is it OK if…? · I'm afraid not · No problem · cloakroom"
      ],
      [
       "Грамматика",
@@ -13484,7 +13484,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Types of film: a comedy, a drama, a horror film, a musical, a science-fiction film, a thriller, an action film, an animated film"
+      "action film · adventure film · animated film · comedy · horror film · musical · science-fiction film · thriller · hit · trick · character · audience · advertise · review · trailer · successful · come out · who · which · special effects"
      ],
      [
       "Грамматика",
@@ -13510,7 +13510,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Conjunctions: and, because, but, if, or, so, that, when, where, while"
+      "and · because · but · if · or · so · that · when · where · while · castle · steal · painting · in big trouble · coach · bored · Would you like to…? · Let me know · It sounds really good · get a lift"
      ],
      [
       "Грамматика",
@@ -13588,7 +13588,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Outdoor activities: camp under the stars, climb a tree, explore a cave, kayak down a river, look for fossils, pick wild fruit, play in the snow, record birdsong, track wild animals, try rock climbing"
+      "camp under the stars · climb a tree · explore a cave · kayak down a river · look for fossils · pick wild fruit · play in the snow · record birdsong · track wild animals · try rock climbing · the great outdoors · outdoor activities · tick off · in any order · no time to lose · section"
      ],
      [
       "Грамматика",
@@ -13614,7 +13614,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "Have you ever…? · I've never · Yes, I have · No, I haven't · ever · never · safari park · fail an exam"
      ],
      [
       "Грамматика",
@@ -13640,7 +13640,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Past participles: been, broken, eaten, flown, grown, made, met, ridden, slept, swum"
+      "been · broken · eaten · flown · grown · had · made · met · ridden · sent · slept · swum · shark · valuable · bad dream · message in a bottle · explorer · the North Pole · most of · none of"
      ],
      [
       "Грамматика",
@@ -13666,7 +13666,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Shops: bakery, bookshop, butcher's, café, chemist's, clothes shop, department store, market, newsagent's, shoe shop, supermarket, sweet shop"
+      "bakery · bookshop · butcher's · café · chemist's · clothes shop · department store · market · newsagent's · shoe shop · supermarket · sweet shop · advertisement · on sale · order online · collect · try on · soap · make-up · surf the internet"
      ],
      [
       "Грамматика",
@@ -13692,7 +13692,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "just · already · yet · has just opened · hasn't opened yet · shopping list · pillow · toothbrush"
      ],
      [
       "Грамматика",
@@ -13718,7 +13718,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Units of measurement: a pair of, a set of, a slice of, a variety of, grams, kilograms, litres, metres, pounds and pence"
+      "a pair of · a set of · a slice of · a variety of · centimetres · metres · kilometres · grams · kilograms · millilitres · litres · pounds and pence · dollars and cents · euros and cents · allowance · amount · part-time job · receive · I nearly forgot · crisps"
      ],
      [
       "Грамматика",
@@ -13796,7 +13796,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Free-time activities: chatting, collecting things, cooking, dancing, going out with friends, photography, playing an instrument, playing computer games, reading books, spending time online, watching TV"
+      "chatting · collecting · cooking · going out with friends · going shopping · listening to music · making things · photography · playing an instrument · playing computer games · playing sport · reading books · singing · acting · dancing · spending time online · watching TV · geocaching · treasure hunt · hide"
      ],
      [
       "Грамматика",
@@ -13822,7 +13822,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "for · since · for a long time · since I was ten · How long have you…? · I've had · badge · belt"
      ],
      [
       "Грамматика",
@@ -13848,7 +13848,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Collocations about having fun: a brilliant day out, a fun hobby, be glad, enjoy yourself, have a great time, have a laugh, have fun"
+      "have fun · have a great time · have a laugh · spend time · be glad · feel happy · enjoy yourself · a fun hobby · a brilliant day out · a fun day out · a fantastic feeling · beekeeping · hive · honey · journalist · fencing · dog training · Tell me about… · Are you glad you…?"
      ],
      [
       "Грамматика",
@@ -13874,7 +13874,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words to describe language learning: article, exercise, guess, list, look up, meaning, mistake, spell, topic, translate"
+      "article · exercise · guess · list · look up · meaning · mistake · spell · topic · translate · language learner · abroad · dictionary · pronunciation · vocabulary · magazine · make a note of · write down · homework diary · local paper"
      ],
      [
       "Грамматика",
@@ -13900,7 +13900,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "three years ago · last year · this term · these days · I've just heard · all over the world · win first prize · notice"
      ],
      [
       "Грамматика",
@@ -13926,7 +13926,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Large numbers: hundred, thousand, million, billion — целиком (seven thousand four hundred and sixty-eight) + ударение в -teen / -ty"
+      "hundred · thousand · million · billion · language family · speaker · second language · native language · main language · continent · die · unfortunately · in total · nationality · capital letter · full stop · modern technology · talking dictionary · come from"
      ],
      [
       "Грамматика",
@@ -14004,7 +14004,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Body parts: ankle, back, blood, brain, ear, finger, heart, mouth, neck, stomach, thumb, toe, tongue"
+      "ankle · back · blood · brain · ear · finger · heart · neck · stomach · thumb · toe · tongue · fall off · hurt yourself · accident · brakes · mouth · by myself · themselves · Help yourselves!"
      ],
      [
       "Грамматика",
@@ -14030,7 +14030,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives to express emotion: angry, confident, embarrassed, lonely, surprised, unhappy, upset, worried"
+      "angry · confident · embarrassed · lonely · surprised · unhappy · upset · worried · earphones · loud music · stomach ache · energy · from time to time · feelings · healthy · What's the matter? · You should… · Why don't you…? · basketball practice"
      ],
      [
       "Грамматика",
@@ -14056,7 +14056,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs о книгах: bring back, find out, give back, pick up, put back, put down, take back, take out"
+      "bring back · find out · give back · pick up · put back · put down · take back · take out · library · return · textbook · for free · well-known · be allowed to · if you want · if you don't hurry · miss the bus · pass the exam"
      ],
      [
       "Грамматика",
@@ -14082,7 +14082,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words about books (9): author, chapter, cover, drawings, end, opinion, pages, shelf, title"
+      "author · chapter · cover · drawings · end · opinion · pages · shelf · title · in my opinion · a huge fan of · stolen · rock band · artist · reader · story · enter a competition · instructions · linking words · special offer"
      ],
      [
       "Грамматика",
@@ -14160,7 +14160,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words to describe cooking (стр. 108 ex.2): add, bake, boil, cover, dry, fill, mix, prepare"
+      "add · prepare · dry · mix · bake · boil · cover with · fill · breakfast cereal · grain · wheat · flour · ingredients · mixture · oven · chef · recipe · pancake · serve · taste"
      ],
      [
       "Грамматика",
@@ -14186,7 +14186,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "is made · is taken · is thrown away · is called · is included · carton · remove · snack"
      ],
      [
       "Грамматика",
@@ -14212,7 +14212,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ingredients: beans, carrots, garlic, melon, pears, potatoes, salt and pepper, steak · способы приготовления (стр. 111 ex.3): fried, grilled, roast · make и do (11): make a cup of tea, make the bed, make a cake, make a mess, make a mistake; do the cleaning, do the dishes, do homework, do the shopping, do the washing"
+      "beans · carrots · garlic · melon · pears · potatoes · salt and pepper · steak · fried · baked · boiled · grilled · roast · make the bed · make a mistake · make a mess · do the cleaning · do the dishes · do the shopping · do the washing"
      ],
      [
       "Грамматика",
@@ -14238,7 +14238,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "change как глагол и существительное"
+      "change · change a ten-pound note · change your life · change planes · a change of shoes · change of address · make a change · bedtime · record company · release · view · rich · suddenly · grow up · crash · brain injury · helmet · documentary film · set up · get better"
      ],
      [
       "Грамматика",
@@ -14264,7 +14264,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "was done · were flown · were invited · decorate · destroy · war · public park · was built"
      ],
      [
       "Грамматика",
@@ -14290,7 +14290,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Life changes: be born"
+      "be born · learn to walk · start school · go to high school · become a teenager · change schools · find part-time work · start working or training · travel · move house · get married · biography · paragraph · full name · gold medal · husband · school trip · get a place · join a band"
      ],
      [
       "Грамматика",
@@ -14525,7 +14525,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Describing people — возраст/внешность/волосы: attractive, bald, blonde, curly, dark, elderly, fair, good-looking, handsome, middle-aged, pretty, straight, teenage, in his/her (early/late) twenties/thirties; характер: careless, cheerful, confident, friendly, funny, miserable, polite, shy + противоположности careful, rude, serious, unfriendly"
+      "attractive · bald · blonde · curly · straight · fair · elderly · middle-aged · good-looking · handsome · in his early twenties · careless · confident · miserable · cheerful · rude · shy · unfriendly · only child · make progress"
      ],
      [
       "Грамматика",
@@ -14551,7 +14551,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prefixes un- / in- / im-: impatient, impolite, impossible, incorrect, independent, unfair, unhealthy, untidy"
+      "impossible · untidy · independent · unkind · impatient · inexpensive · unknown · impolite · invisible · unhealthy · unwell · unfair · unlucky · incorrect · I'm really into · I'm interested in · at the moment · right now · fairly · a bit"
      ],
      [
       "Грамматика",
@@ -14577,7 +14577,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Clothes — adjectives: badly-dressed, brand new, casual, comfortable / uncomfortable, loose-fitting, second-hand, skinny, smart, trendy, unfashionable, well-dressed"
+      "well-dressed · badly-dressed · brand new · second-hand · casual · smart · comfortable · uncomfortable · loose-fitting · skinny · trendy · unfashionable · youth culture · generation · trend · messy · clothing · hairstyle · tracksuit · necklace"
      ],
      [
       "Грамматика",
@@ -14603,7 +14603,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adverbs (от 15 прилагательных): amazing, bad, careful, early, fast, good, healthy, heavy, honest, lazy, lucky, polite, quick, rude, serious → amazingly, badly, carefully… + неправильные fast, hard, well, early"
+      "amazingly · badly · carefully · early · fast · well · healthily · heavily · honestly · lazily · luckily · politely · quickly · rudely · seriously · hard · angrily · beard · tights · department store"
      ],
      [
       "Грамматика",
@@ -14655,7 +14655,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Life events: be born, get a degree, get a driving licence, get a job, get married, go to university, have children, leave home, move home, retire, start school, vote"
+      "be born · start school · leave school · go to university · get a degree · get a driving licence · get a job · leave home · move home · get married · have children · retire · vote · huge · tiny · awful · unbelievable · stay in contact · more exciting than · aren't as healthy as"
      ],
      [
       "Грамматика",
@@ -14681,7 +14681,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "too / enough / not enough"
+      "too busy · not long enough · enough exercise · tight · hear from you · Congratulations on · awesome · loads of · I guess · mate · Speak soon · Write soon · See you soon"
      ],
      [
       "Грамматика",
@@ -14707,7 +14707,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports: athletics, boxing, climbing, cycling, gymnastics, ice hockey, jogging, rugby, squash, surfing, volleyball, windsurfing"
+      "athletics · boxing · climbing · cycling · gymnastics · ice hockey · ice skating · jogging · rugby · squash · surfing · volleyball · windsurfing · gears · stunt · track · helmet · knee and elbow guards · fear · a real passion for"
      ],
      [
       "Грамматика",
@@ -14733,7 +14733,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words with different meanings: coach, exercise, fit, match, point, train, trainer, work out"
+      "exercise · fit · match · point · trainer · work out · coach · train · referee · fan · goal · kick · allow · take part in · score · come third · It was really exciting · It was so cool"
      ],
      [
       "Грамматика",
@@ -14811,7 +14811,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Crimes and criminals: burglar / burglary, hacker / hacking, pickpocket / pickpocketing, rob, shoplifter / shoplifting, steal, theft, thief, vandal / vandalism"
+      "burglary · hacking · pickpocketing · shoplifting · theft · vandalism · burglar · hacker · pickpocket · shoplifter · thief · vandal · steal · rob · illegal · law · rule · compulsory · fine · be fined"
      ],
      [
       "Грамматика",
@@ -14837,7 +14837,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "ourselves, yourselves, themselves + each other"
+      "myself · yourself · himself · ourselves · yourselves · themselves · each other · enjoy yourself · school trip · purse · suddenly · immediately · nearby · run after · hero"
      ],
      [
       "Грамматика",
@@ -14863,7 +14863,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "City problems: crowds, graffiti, green spaces, pollution, power cut, public transport, rubbish, rush hour, traffic jam"
+      "crowds · graffiti · green spaces · pollution · power cut · public transport · rubbish · rush hour · traffic jam · invention · design · petrol · torch · electricity · have access to · powerful · shocked · instead · a few · a little"
      ],
      [
       "Грамматика",
@@ -14889,7 +14889,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Compounds noun + noun: bus stop, pedestrian crossing, recycling bin, road sign, speed limit, taxi rank"
+      "apartment building · bus stop · pedestrian crossing · post box · recycling bin · road sign · speed limit · taxi rank · That's true · Personally, I think · If you ask me · It seems to me · I completely agree · maybe you're right · I'm not sure · I don't think so · advantage · disadvantage"
      ],
      [
       "Грамматика",
@@ -14941,7 +14941,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "be, do, have, make: be someone's fault, do someone a favour, have an argument, have fun, have something in common, make friends, make angry"
+      "make someone angry · have problems with · have an argument · be annoyed with · be on your own · do something · have fun · do someone a favour · be wrong · make friends · be someone's fault · have in common · password · lock · apologise · behave yourself · trust · sensible · advice"
      ],
      [
       "Грамматика",
@@ -14967,7 +14967,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs — relationships: come round, fall out, get on, get together, hang out, look after, make up, split up"
+      "hang out · get on well with · get together · fall out with · come round · look after · make up · split up · have to · don't have to · mustn't · shouldn't · How's it going? · look forward to · Remember to · a good idea to · I can't wait to · exchange trip · pack"
      ],
      [
       "Грамматика",
@@ -14993,7 +14993,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "International travel: baggage hall, boarding pass, check-in desk, customs, departure gate, passport control, queue, security check"
+      "baggage · baggage hall · boarding pass · check-in desk · customs · departure gate · passport · passport control · queue · security check · sign · go sightseeing · have a go at · noodles · uncooked · flavour · vending machine · costume"
      ],
      [
       "Грамматика",
@@ -15019,7 +15019,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs — travel: check in, get back, get in, go away, look around, pick up, set off, take off"
+      "go away · set off · get back · take off · check in · get in · look around · pick up · be going to · first prize · closing date · Why don't we...? · How about...? · We could... · That sounds great! · Yes, let's do that · a better idea"
      ],
      [
       "Грамматика",
@@ -15097,7 +15097,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Money and shopping: bank account, change, checkout, give away, price, receipt, save up, special offer, take back; из чтения: pay back, afford, regret, run out of, suffer from"
+      "save up · bank account · price · special offer · checkout · change · receipt · take back · give away · pocket money · charity shop · pay back · afford · regret · run out of · suffer from · shopaholic · price tag · half price · credit card"
      ],
      [
       "Грамматика",
@@ -15123,7 +15123,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "Have you ever...? · I've never · have been to · have gone to · worn · chosen · lent · written"
      ],
      [
       "Грамматика",
@@ -15149,7 +15149,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Easily confused words: pay, charge, cost"
+      "pay · charge · cost · free of charge · delivery · enter · send back · take ages · unfortunately · winner · a few days later · as soon as · security guard"
      ],
      [
       "Грамматика",
@@ -15175,7 +15175,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food and drink adjectives: bitter, delicious, disgusting, fresh, frozen, horrible, juicy, raw, sour, spicy, sweet, tasty"
+      "juicy · sour · raw · spicy · bitter · sweet · frozen · fresh · delicious · disgusting · horrible · tasty · giant · recipe · lamb · low-quality · ingredient · creamy · salty · set up a blog"
      ],
      [
       "Грамматика",
@@ -15201,7 +15201,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "How long...? · for two years · since he started · for a long time · since 2010 · midday · a few years · eat out"
      ],
      [
       "Грамматика",
@@ -15227,7 +15227,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "look, taste, smell"
+      "look · taste · smell · upset · dish · available · And to drink? · What would you like? · Could I have...? · I'll have... · I'd like... · Anything else? · eat in · Here you are · Here's your change · veggie · sparkling water · grilled chicken"
      ],
      [
       "Грамматика",
@@ -15305,7 +15305,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Части тела (14): ankle, back, cheek, chest, chin, elbow, finger, forehead, knee, neck, shoulder, throat, thumb, toe; болезни: aches, broken, (a) cold, (a) cough, (a) cut, earache, (a) fever, flu, sore, stomach ache, toothache"
+      "ankle · cheek · chest · chin · elbow · forehead · knee · shoulder · throat · thumb · toe · aches · broken · cough · fever · earache · flu · sore · stomach ache · toothache"
      ],
      [
       "Грамматика",
@@ -15331,7 +15331,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Illnesses and injuries — verbs: be sick, break, catch, cut, feel better, get better, have, hurt, injure"
+      "be sick · catch a cold · break your leg · cut · hurt · injure · feel better · get better · feel ill · keep fit · have a goal · race · compete in · encourage · carry on · regularly · healthy diet · avoid · routine"
      ],
      [
       "Грамматика",
@@ -15357,7 +15357,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Animals (14): ant, bat, bee, butterfly, deer, donkey, eagle, fly, fox, frog, mosquito, shark, wolf, worm"
+      "ant · bat · bee · butterfly · deer · donkey · eagle · fly · fox · frog · mosquito · shark · wolf · worm · harmless · poison · blind · species · bite · rare"
      ],
      [
       "Грамматика",
@@ -15383,7 +15383,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adverbs of probability: definitely, definitely not, perhaps, probably"
+      "might be · could be · must be · can't be · definitely · definitely not · probably · probably not · perhaps · maybe · wildlife · creature · wheelchair user · emergency services · rescue dog · on the left · in the middle"
      ],
      [
       "Грамматика",
@@ -15461,7 +15461,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives — moods and feelings: amazed, brave, confused, disappointed, embarrassed, exhausted, grateful, hopeful, proud, relaxed, scared, stressed"
+      "amazed · brave · confused · disappointed · embarrassed · exhausted · grateful · hopeful · proud · relaxed · scared · stressed · in a good mood · come up with · analyse · put off · dreadful · according to · research"
      ],
      [
       "Грамматика",
@@ -15487,7 +15487,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "just · already · yet · has just begun · have already been · fully charged · dentist's appointment"
      ],
      [
       "Грамматика",
@@ -15513,7 +15513,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives -ed / -ing: annoyed / annoying, bored / boring, confusing, disappointing, embarrassing, tiring"
+      "confusing · bored · boring · annoyed · annoying · tired · tiring · disappointing · embarrassing · relaxing · full of energy · challenging · in my view · Can you imagine...? · For me · I would say that · spare time"
      ],
      [
       "Грамматика",
@@ -15539,7 +15539,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "TV and film (12 жанров): action thriller, animation, chat show, comedy, crime drama, documentary, horror film, period drama, reality show, science fiction, soap opera, the news"
+      "action thriller · animation · chat show · comedy · crime drama · documentary · horror film · period drama · reality show · science fiction · soap opera · the news · I can't stand · warning · appear · hire · in charge of · role · support · extra"
      ],
      [
       "Грамматика",
@@ -15565,7 +15565,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Talking about films and shows: character, clip, plot, review, series, soundtrack, trailer"
+      "character · clip · plot · review · series · soundtrack · trailer · hard to follow · sci-fi · attitude · special effects · Let's decide · a good choice · be happy with"
      ],
      [
       "Грамматика",
@@ -15617,7 +15617,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Computer phrases: delete a file, do a search, download a podcast, have a virus, install an app, password, share links, upload photos"
+      "delete a file · have a virus · share links · do a search · upload photos · install an app · download a podcast · follow-up question · improve · suitable for · great value for money · high-quality · advanced level · revise · compete against · progress · traditional"
      ],
      [
       "Грамматика",
@@ -15643,7 +15643,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "is called · are added · aren't downloaded · is given · by its users · is used by · advertise · click"
      ],
      [
       "Грамматика",
@@ -15669,7 +15669,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs — technology: look up, plug in, shut down, switch on / off, take out, turn up / down"
+      "look up · plug in · shut down · switch on · switch off · take out · turn up · turn down · turn on · turn off · road trip · theme park · rollercoaster · get bored · I'd recommend · in my opinion · Have a great time!"
      ],
      [
       "Грамматика",
@@ -15695,7 +15695,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Doing experiments: blow, boil, cover, fill, pour, rub, shake, stir, tie, wrap"
+      "blow · cover · rub · tie · boil · fill · pour · shake · stir · wrap · experiment · liquid · upside down · lid · float · aim · trap · proof · drop · achievement"
      ],
      [
       "Грамматика",
@@ -15721,7 +15721,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "unless · if we don't stop · climate change · heat · press · light the candles · get lost · shake hands"
      ],
      [
       "Грамматика",
@@ -15747,7 +15747,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs — science: add up, blow up, carry out, cut up, take away, work out"
+      "add up · cut up · carry out · take away · blow up · inventor · neighbour · frightened · equipment · It looks like · some sort of · a kind of · They seem"
      ],
      [
       "Грамматика",
@@ -15825,7 +15825,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Arts and entertainment: audience, biography, director, gallery, novel, painter, painting, poet, poetry, sculpture, studio, writer"
+      "audience · biography · director · gallery · novel · painter · painting · poet · poetry · sculpture · studio · writer · performer · perform · stunt double · publisher · ghostwriter · advise · remind · persuade"
      ],
      [
       "Грамматика",
@@ -15851,7 +15851,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives -al / -ful: central, cheerful, colourful, historical, natural, original, painful, peaceful, political, stressful, successful"
+      "successful · natural · historical · colourful · peaceful · original · painful · political · stressful · central · as a child · at the age of · by the time · nowadays · career · best-selling · charity · earn"
      ],
      [
       "Грамматика",
@@ -15877,7 +15877,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Jobs: architect, babysitter, builder, firefighter, coach, hairdresser, journalist, lawyer, pharmacist, politician, presenter, vet"
+      "architect · babysitter · builder · firefighter · hairdresser · journalist · lawyer · pharmacist · politician · presenter · vet · a wide range of · chance · fresh ideas · unforgettable · prime minister · take over · headteacher · annual · nine-to-five job"
      ],
      [
       "Грамматика",
@@ -15903,7 +15903,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "if I could · I'd go mad · what would it be? · if I were · get paid · waste so much time · If I were you"
      ],
      [
       "Грамматика",
@@ -15929,7 +15929,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Suffixes -er / -or / -ist / -ian: actor, artist, blogger, cleaner, comedian, competitor, film director, goalkeeper, guitarist, musician, novelist, receptionist, runner, scientist, supporter, vegetarian, visitor"
+      "actor · artist · cleaner · musician · receptionist · runner · visitor · film director · blogger · competitor · scientist · supporter · vegetarian · guitarist · novelist · comedian · goalkeeper · see what you mean · might be better · weekend job"
      ],
      [
       "Грамматика",
@@ -15981,7 +15981,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Things that you read: advert, article, brochure, e-book, graphic novel, note, notice, poster, sticker"
+      "advert · article · brochure · e-book · graphic novel · note · notice · paper · poster · sticker · printed · digital · handle with care · CV · qualifications · experience · staff · be permitted · accompanied by an adult · be in trouble"
      ],
      [
       "Грамматика",
@@ -16007,7 +16007,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "said he wanted · told me · wouldn't get angry · was working till · said she could · handwriting · noticeboard · graphic designer"
      ],
      [
       "Грамматика",
@@ -16033,7 +16033,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "say, speak, talk, tell"
+      "say · speak · talk · tell · tell the truth · title · author · main character · spoiler · spy · criminal · belong to · in case · fantasy novel · the rest of"
      ],
      [
       "Грамматика",
@@ -16059,7 +16059,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Collocations — thinking: cross your mind, give someone a hint, have a thought, have second thoughts, lose your concentration, make up your mind, use your imagination"
+      "lose your concentration · give someone a hint · cross your mind · have a thought · have second thoughts · make up your mind · use your imagination · trick · pay attention to · optical illusion · pattern · brain · make guesses · estimate · enemy · from a distance"
      ],
      [
       "Грамматика",
@@ -16085,7 +16085,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "was used · was asked to · was created by · was invented · were called · pavement · canal · hole"
      ],
      [
       "Грамматика",
@@ -16111,7 +16111,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "look (at), see, watch"
+      "look at · see · watch · magician · magic trick · mystery · keep secrets · You won't believe this · hard to believe · You're joking · Are you serious? · No way! · can't believe my eyes · That just isn't possible"
      ],
      [
       "Грамматика",
@@ -16398,7 +16398,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Shopping: charge, discount, exchange, online shopping, promotions, purchases, receipt, refunds, send something back, serve, service, shop (v.), spend"
+      "shop · spend · charge · online shopping · send something back · discount · refund · purchase · promotion · serve · service · exchange · receipt · can afford · checkout · second-hand · special offer · good value for money · keen on · plenty of"
      ],
      [
       "Грамматика",
@@ -16424,7 +16424,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Compounds c any-: anybody, anyone, anything, anywhere"
+      "anyone · anything · anywhere · any more · any longer · any better · any good · customer service · shopping centre · online store · assistant · save up for · extra information"
      ],
      [
       "Грамматика",
@@ -16450,7 +16450,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Personality adjectives: annoying, anxious, easygoing, jealous, loyal, reliable, sensible, sensitive, silly, sociable, talented, thoughtful; из описаний квиза: caring, cheerful, confident, cruel, honest"
+      "annoying · anxious · sensitive · silly · reliable · sensible · thoughtful · easygoing · jealous · sociable · talented · loyal · honest · caring · cruel · confident · find out · pal · hug · stay in touch"
      ],
      [
       "Грамматика",
@@ -16476,7 +16476,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prefixes un- / dis-: disagree, disappear, dislike, unkind, unlucky, unpleasant, unreliable"
+      "good at · afraid of · crazy about · interested in · tired of · can't stand · don't mind · disagree · dislike · unkind · disappear · unlucky · unpleasant · unreliable · unhappy · uninteresting · surname · get to know · generous"
      ],
      [
       "Грамматика",
@@ -16528,7 +16528,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "half price · parcel · overnight · doubt · upcoming · fee · radio presenter · playlist · up-to-date"
      ],
      [
       "Грамматика",
@@ -16554,7 +16554,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports phrases: beat the other team, enter a competition, give someone the chance, have a go at something, join a club, lose a match, miss an opportunity, score a goal, win a prize"
+      "enter a competition · tournament · win a prize · score a goal · lose a match · beat the other team · have a go at something · join a club · give someone the chance · miss an opportunity · active · take part in · break a world record · compete · make progress · achieve a goal · at the moment"
      ],
      [
       "Грамматика",
@@ -16580,7 +16580,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Suffixes -ist / -er / -or: canoeist, climber, competitor, cyclist, finalist, footballer, loser, medallist, player, sailor, spectator, supporter, surfer, swimmer, winner"
+      "runner · competitor · canoeist · climber · footballer · sailor · spectator · surfer · swimmer · winner · player · cyclist · loser · supporter · finalist · medallist · raise money · donate · in addition · Why don't we …?"
      ],
      [
       "Грамматика",
@@ -16606,7 +16606,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Extreme weather: blow, earthquake, fall down, flood, flow, lightning, pour, rise, shake, snowstorm, tornado"
+      "earthquake · flood · lightning · snowstorm · tornado · blow · fall down · flow · pour · rise · shake · powerful · destroy · edge · rare · accompany · by accident · cause damage · have an effect on · used to"
      ],
      [
       "Грамматика",
@@ -16632,7 +16632,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs: blow away, burn down, clear up, come out, fall down, put out"
+      "blow away · burn down · clear up · come out · put out · get lost · snow cave · tracks · outdoor activity · Let me think. · Do you mean …? · that kind of thing · rescue team · stay alive"
      ],
      [
       "Грамматика",
@@ -16684,7 +16684,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "backpacking · have nothing in common · sights · hang around with · essential · get rid of · waterproof · guest house · luxury hotel"
      ],
      [
       "Грамматика",
@@ -16710,7 +16710,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Verbs for making things: create, customise, decorate, design, fix, mend, rebuild, recycle, sew"
+      "create · customise · decorate · design · fix · mend · rebuild · recycle · sew · pattern · brand · manufacturer · launch · build up · review · set up · communicate with · lead to · give up · while"
      ],
      [
       "Грамматика",
@@ -16736,7 +16736,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Time adverbs: finally, first, later, next, suddenly, then"
+      "first · then · next · suddenly · later · finally · try on · pick out · designer label · sale · character · main events · gift · at the beginning"
      ],
      [
       "Грамматика",
@@ -16762,7 +16762,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Health verbs: ache, beat, bleed, blink, blow your nose, breathe, burn, cough, injure, recover, yawn"
+      "ache · beat · bleed · blink · blow your nose · breathe · burn · cough · injure · recover · yawn · sneeze · device · concentrate · mood · feature · cut · don't have to · mustn't · ought to"
      ],
      [
       "Грамматика",
@@ -16788,7 +16788,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Слова с some / any / every / no"
+      "someone · no one · nothing · something · somewhere · everyone · everywhere · everything · nowhere · In my opinion … · In my view … · What do you think? · Do you agree? · flu · sore · stomach ache · pharmacy"
      ],
      [
       "Грамматика",
@@ -16840,7 +16840,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "script · documentary · inspired · get in touch with · career · grant · movie set · look out for"
      ],
      [
       "Грамматика",
@@ -16866,7 +16866,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Music: celebrity, clip, concert hall, DJ, festival, gig, guitarist, live, lyrics, music channel, music video, musicians, production, sound technician, studio"
+      "celebrity · clip · concert hall · DJ · festival · gig · guitarist · live · lyrics · music channel · music video · musician · production · sound technician · studio · shoot to fame · interact with · sign up with · upload · yet"
      ],
      [
       "Грамматика",
@@ -16892,7 +16892,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Word families: achieve / achievement, advertise / advertisement, entertain / entertainer / entertainment, perform / performance / performer"
+      "perform · performance · performer · advertise · advertisement · entertain · entertainment · entertainer · entertaining · achieve · achievement · record · take place · awesome · loads of · mates · scary · on stage · Write soon"
      ],
      [
       "Грамматика",
@@ -16918,7 +16918,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Architecture: brand new, classic, cosy, fresh, historic, modern, original, spectacular, traditional, unusual"
+      "brand new · original · spectacular · contemporary · unusual · narrow · stylish · fresh · classic · historic · traditional · cosy · modern · architect · lighthouse · be located in · be divided into · in the shade · belong to · not as … as"
      ],
      [
       "Грамматика",
@@ -16944,7 +16944,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Strong adjectives and adverbs: absolutely, ancient, enormous, exhausted, extremely, freezing, incredibly, terrible"
+      "ancient · enormous · exhausted · freezing · terrible · absolutely · incredibly · extremely · It looks like … · It seems to be … · some kind of · something like that · leather · square · gorgeous · peaceful"
      ],
      [
       "Грамматика",
@@ -16996,7 +16996,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "Northern Lights · equator · particle · solar wind · the other day · milkshake · stay healthy"
      ],
      [
       "Грамматика",
@@ -17022,7 +17022,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Technology: charge, connection, display, experiments, fuel, invention, plug in, power, pump, satellite"
+      "connection · display · experiment · fuel · invention · plug in · power · pump · satellite · driverless car · battery · get ahead · hands-on · life skills · get noticed · move forward · public support · care about · charity · be going to"
      ],
      [
       "Грамматика",
@@ -17048,7 +17048,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "enough, too, very, not … enough"
+      "enough · too · not … enough · too complicated · safe enough · post updates · download · graphics · last longer · available · spelling · punctuation · word order"
      ],
      [
       "Грамматика",
@@ -17074,7 +17074,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Nature and wildlife: creature, crop, endangered, environment, habitat, hunting, jungle, landscape, population, rainforest"
+      "creature · crop · endangered · environment · habitat · human · hunting · jungle · landscape · population · rainforest · survive · in the long term · tropical · the wild · consist of · rescue centre · species · unless · If I were you"
      ],
      [
       "Грамматика",
@@ -17100,7 +17100,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrases with at: at first, at its best, at least, at long last, at once, at present, at risk"
+      "at least · at long last · at first · at its best · at risk · at once · at present · extinction · marine animals · wildlife park · interrupt · I missed that. · Going back to … · Like I said before, …"
      ],
      [
       "Грамматика",
@@ -17178,7 +17178,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School: attend, boarding school, break up, degree, do well / do badly, education, primary, qualifications, secondary, undergraduate"
+      "attend · boarding school · break up · degree · do well · do badly · education · primary school · secondary school · qualification · undergraduate · Year 1 · apply for · ordinary · celebrate · surrounded by · effort · by hand · by mistake · three years earlier"
      ],
      [
       "Грамматика",
@@ -17204,7 +17204,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Compound nouns: blackboard, break time, classroom, head teacher, lunchtime, school bus, textbook, timetable, whiteboard"
+      "blackboard · break time · head teacher · homework · lunchtime · school bus · textbook · timetable · whiteboard · classroom · bus stop · take the register · carry on · hand in · mark · look forward to · as usual · angrily · cheerfully · immediately"
      ],
      [
       "Грамматика",
@@ -17230,7 +17230,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Travel: abroad, be held up, check in, go away, land, reach, sail, set off, tour, unpack"
+      "abroad · be held up · check in · go away · land · reach · sail · set off · go on a tour · unpack · besties · research · ID · airline · youth hostel · give permission · in case · needn't · let · make"
      ],
      [
       "Грамматика",
@@ -17256,7 +17256,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrases with on: on board, on display, on foot, on my own, on purpose, on sale, on time"
+      "on board · on display · on foot · on purpose · on sale · on time · on my own · boarding card · fasten your seat belt · announcement · cabin crew · destination · arrival time · above all · stuff like that · I can't wait · departure"
      ],
      [
       "Грамматика",
@@ -17308,7 +17308,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "stressed · attractive · satisfied · the end result · elbow · queue · brochure · prize money"
      ],
      [
       "Грамматика",
@@ -17334,7 +17334,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Social media: block, comment, follow, like, post, share, tag, take down"
+      "block · comment · follow · like · post · share · tag · take down · airbrushing · tidy up · editing · body image · speak out · fight for · on a smaller scale · spread a message · natural look · advert · label · attitude"
      ],
      [
       "Грамматика",
@@ -17360,7 +17360,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "past participle · are changed · was used · can be done · couldn't be shown · must be booked · was delivered"
      ],
      [
       "Грамматика",
@@ -17386,7 +17386,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrases with in: in advance, in detail, in fact, in future, in general, in particular, in the end"
+      "in detail · in fact · in general · in future · in advance · in particular · in the end · impressive · advantage · disadvantage · for a start · plus · annoyingly · overall · disappointing · worth the money · wish list · recommend"
      ],
      [
       "Грамматика",
@@ -17412,7 +17412,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Verbs for cooking: bake, bite, boil, burn, freeze, fry, grill, roast, steam, stir, taste"
+      "barbecue · roast · bite · freeze · fry · grill · stir · boil · taste · bake · steam · ingredient · dish · spicy · suppose · clear · employee · decision · pick up · Let me know"
      ],
      [
       "Грамматика",
@@ -17438,7 +17438,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "who · which · where · whose · relative clause · close down · cookery competition · leave out"
      ],
      [
       "Грамматика",
@@ -17464,7 +17464,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Transitive and intransitive verbs"
+      "transitive verb · intransitive · object · frying pan · vegetarian · make arrangements · outdoors · How about …? · What if we …? · a better choice · It's time to decide! · flavour · takeaway · help yourself"
      ],
      [
       "Грамматика",
@@ -17516,7 +17516,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "opening times · challenging · injury · examiner · candidate"
      ],
      [
       "Грамматика",
@@ -17542,7 +17542,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Artificial and natural world: air conditioning, facilities, health centre, historic buildings, modern architecture, open spaces, pollution, ruins, street light, valley, wildlife"
+      "air conditioning · wildlife · valley · historic buildings · monument · ruins · pollution · street light · modern architecture · peace and quiet · open spaces · facilities · health centre · season · Aussie · down under · the outback · bug · creek · the best of both worlds"
      ],
      [
       "Грамматика",
@@ -17568,7 +17568,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "all year round · a six-hour drive · suburb · the same · in the countryside · the capital of · scenery · narrow lanes"
      ],
      [
       "Грамматика",
@@ -17594,7 +17594,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs: catch up with someone, end up, move in / out, show someone around, stay in"
+      "catch up with · end up · move in · move out · show someone around · stay in · meet up · lively · despite · however · actually · crowded · snack · I'd recommend …"
      ],
      [
       "Грамматика",
@@ -17620,7 +17620,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Film: animated, appear, come out, direct, director, musical, performance, recording, role, soundtrack"
+      "animated · appear · direct · director · musical · recording · role · soundtrack · lead role · starring · feature film · premiere · red carpet · filmmaker · run a channel · behind the camera · fit everything in · intend to · fulfil a goal · get feedback"
      ],
      [
       "Грамматика",
@@ -17646,7 +17646,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "reported speech · direct speech · reporting verb · He said (that) … · She told us (that) … · the next day"
      ],
      [
       "Грамматика",
@@ -17672,7 +17672,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Reporting verbs: announce, demand, explain, insist, suggest"
+      "announce · demand · explain · insist · suggest · film location · main character · ending · audience · realistic · In the background · On the left · In the middle · It might be …"
      ],
      [
       "Грамматика",
@@ -17724,7 +17724,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "describe · in a different way · situation · reach an agreement · topic"
      ],
      [
       "Грамматика",
@@ -17750,7 +17750,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Verbs of communication: apologise, complain, disagree, joke, promise, remind, warn, wonder"
+      "apologise · complain · remind · warn · joke · wonder · promise · instant message · face-to-face · questionnaire · turn out to be · genuine · refuse · solve the mystery · for a small charge · confirm · grateful · borrow · whether · want to know"
      ],
      [
       "Грамматика",
@@ -17776,7 +17776,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adverbs of degree: fairly, pretty, quite, reasonably"
+      "fairly · pretty · quite · reasonably · well-behaved · typical · bother · nowadays · thanks to · access · look up · account · messaging app · publish · Many people think …"
      ],
      [
       "Грамматика",
@@ -17802,7 +17802,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Personal feelings and qualities: annoyed, charming, curious, delighted, lonely, mad (about), nasty, professional, rude, shy, stressful, unexpected"
+      "annoyed · charming · curious · delighted · lonely · mad about · nasty · professional · rude · shy · stressful · unexpected · autograph · unwell · bullying · camp out · reach out to · care package · have something done · had my phone stolen"
      ],
      [
       "Грамматика",
@@ -17828,7 +17828,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prepositions and conjunctions: according to, because of, besides, despite, instead of, unless"
+      "according to · because of · besides · instead of · appearance · private life · paparazzi · trust · Why do you say that? · But what about …? · That's an interesting point. · I suppose so · It depends"
      ],
      [
       "Грамматика",
@@ -17880,7 +17880,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Экзаменационная лексика по заданию"
+      "texting · make phone calls · receive · as fully as possible"
      ],
      [
       "Грамматика",
@@ -17906,7 +17906,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Work tasks: arrange, calculate, deal with, deliver, develop, handle, install, manage, organise, produce, run, update"
+      "arrange · calculate · deal with · deliver · develop · handle · install · manage · organise · produce · run · update · work experience · gain experience · above-average ability · easy access to · cope with · demanding · accountant · enquiry"
      ],
      [
       "Грамматика",
@@ -17932,7 +17932,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "although · whereas · so that · in order to · as · linking words · weather forecast"
      ],
      [
       "Грамматика",
@@ -17958,7 +17958,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "as и like"
+      "work as · known as · look like · dress up as · receptionist · canteen · smart clothes · penfriend · waiter · earn · firefighter · hard work · Thanks for your email."
      ],
      [
       "Грамматика",
@@ -17984,7 +17984,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Hopes and dreams: achieve, admire, aim, dream, encourage, imagine, try your best"
+      "admire · aim · choose · dream · encourage · imagine · try your best · take up · meaningful · leisure centre · volunteer · abilities · sponsor · take on · help out · make memories · extra cash · pocket money · challenge · care home"
      ],
      [
       "Грамматика",
@@ -18010,7 +18010,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в практике"
+      "direct object · indirect object · lend · told me a secret · sent me this photograph · brought me some flowers"
      ],
      [
       "Грамматика",
@@ -18036,7 +18036,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phrasal verbs: believe in, depend on, get into, go for, join in, keep on, miss out, work out"
+      "go for · keep on · get into · join in · depend on · believe in · work out · miss out on · make the most of · coach · schedule · benefits · rock climbing · I completely agree · That's an excellent idea! · at the same time · Do you think the same?"
      ],
      [
       "Грамматика",
@@ -20148,7 +20148,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School life · Higher education"
+      "assignment · continuous assessment · coursework · grade · mark · higher education · campus · lecture hall · term · timetable · notes · subject · degree · facilities · personal tutor · tutorial · undergraduate · postgraduate · scholarship · student loan"
      ],
      [
       "Грамматика",
@@ -20174,7 +20174,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в тексте · незнакомые слова по контексту"
+      "extra-curricular activity · out of the ordinary · take your mind off · a bite to eat · staff · reckon · be into · role-play · behave as if · current affairs"
      ],
      [
       "Грамматика",
@@ -20200,7 +20200,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: do and make (кн. 9)"
+      "constantly · continually · at this very moment · for ages · make a decision · make a choice · make a mistake · make an effort · make an excuse · make a promise · make a suggestion · make progress · make an appointment · do a course · do a degree · do an essay · do chores · do a favour · do your best · do well"
      ],
      [
       "Грамматика",
@@ -20226,7 +20226,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "study abroad · pros and cons · homesick · living costs · beforehand · avoid doing · risk doing · suggest doing · consider doing · manage to do · can't stand doing · look up · come across · make a bad impression"
      ],
      [
       "Грамматика",
@@ -20252,7 +20252,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank + Writing bank: useful language"
+      "I prefer revising alone · I'd prefer to · I'd rather not · would rather … than · hang out · sorry I haven't written · how are things? · by the way · that reminds me · write back soon · bye for now · all the best"
      ],
      [
       "Грамматика",
@@ -20330,7 +20330,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Work conditions and responsibilities · Working life, hours and pay"
+      "employee · employer · earn a salary · high-pressure · manual · permanent · temporary · secure · self-employed · skilled · be made redundant · be sacked · resign · retire · do shift work · on flexitime · on the minimum wage · sign a contract · colleague · in dangerous conditions"
      ],
      [
       "Грамматика",
@@ -20356,7 +20356,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в тексте · незнакомые слова по контексту"
+      "summit · intrepid · indigenous · gear · pool · open somebody's eyes · insight · leave out · miss out on · year after year"
      ],
      [
       "Грамматика",
@@ -20382,7 +20382,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Phrasal verbs — work (кн. 21)"
+      "used to · didn't use to · would · while · apply for a job · put an end to · set up · fill in · turn down · keep at · put somebody off · take over · work on · keep up with · get ahead · put something off · internship"
      ],
      [
       "Грамматика",
@@ -20408,7 +20408,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "calculation · qualifications · space race · take off · land · pioneer · contribution · award · hand in · by the time · the night before · work overtime · in charge of · responsible for · throw away"
      ],
      [
       "Грамматика",
@@ -20434,7 +20434,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank + Writing bank: useful language"
+      "what about you? · don't you think so? · I see what you mean · I suppose so · up to a point · it depends on · job security · chances for promotion · deal with the public · at first · be offered a job · in the end"
      ],
      [
       "Грамматика",
@@ -20512,7 +20512,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words connected with transport and travel"
+      "carbon emission · commute · gate · departure lounge · give somebody a lift · launch · motorway · overtake · seat belt · board · cancellation · contactless · delay · destination · fare · fine · lost property · off-peak · ticket inspector · travel update"
      ],
      [
       "Грамматика",
@@ -20538,7 +20538,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в тексте · незнакомые слова по контексту"
+      "the norm · source · brake · handle · take your eyes off · misleading · take to the sky · driverless · vehicle · in the long term"
      ],
      [
       "Грамматика",
@@ -20564,7 +20564,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Prefixes (кн. 35)"
+      "be going to · as soon as · until · set off · crew · voyage · irregular · illegal · illogical · immature · impatient · impractical · inexperienced · irrelevant · irresponsible · unreliable · unpredictable · miscalculate · underestimate · unsuccessful"
      ],
      [
       "Грамматика",
@@ -20590,7 +20590,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "entrepreneur · eco-friendly · rocket · cargo · spacecraft · space tourism · determination · supersonic · reusable · will be developing · will have landed · come true · save up · look forward to"
      ],
      [
       "Грамматика",
@@ -20616,7 +20616,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank + Writing bank: useful language"
+      "both photographs show · traffic jam · one big difference · whereas · on the one hand · on the other hand · as far as I'm concerned · furthermore · to begin with · to sum up · nevertheless · drop off"
      ],
      [
       "Грамматика",
@@ -20694,7 +20694,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Personality adjectives · Idioms — personality"
+      "broad-minded · down-to-earth · laid-back · reserved · resourceful · considerate · insecure · moody · resilient · self-confident · tactful · untrustworthy · big-headed · outgoing · narrow-minded · a big mouth · a bright spark · a great laugh · a live wire · pain in the neck"
      ],
      [
       "Грамматика",
@@ -20720,7 +20720,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в тексте · незнакомые слова по контексту"
+      "wallflower · party animal · social butterfly · relate to · the life and soul · bring to the table · see the bigger picture · rise to the occasion · take centre-stage · in the spotlight"
      ],
      [
       "Грамматика",
@@ -20746,7 +20746,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Noun suffixes (кн. 47)"
+      "slightly · significantly · not as … as · the sooner, the better · better late than never · easier said than done · the more, the merrier · better safe than sorry · psychologist · historian · sensitivity · shyness · preference · appearance · involvement · relationship · boredom · distraction · creativity · freedom"
      ],
      [
       "Грамматика",
@@ -20772,7 +20772,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "genius · mirror script · ahead of their time · curiosity · open-minded · passionate about · come up with · owe a lot to · be able to · will be able to · succeed in doing · crack the code"
      ],
      [
       "Грамматика",
@@ -20798,7 +20798,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank + Writing bank: useful language"
+      "to start with · first of all · what's more · last but not least · in short · in conclusion · influential · inspirational · personally speaking · to be honest · let me explain why · role model"
      ],
      [
       "Грамматика",
@@ -20876,7 +20876,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Spending and saving money · Idioms — money"
+      "cashpoint · bank charge · bargain · waste money · debit card · discount · receipt · refund · afford · allowance · budget · purchase · swipe · tax · value for money · snap up a bargain · cost an arm and a leg · spend a fortune · tighten your belt · throw money down the drain"
      ],
      [
       "Грамматика",
@@ -20902,7 +20902,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в тексте · незнакомые слова по контексту"
+      "adopt · do away with · as long as · run out · keep track of · dodge · cashless · get into debt · spending habits · raise money"
      ],
      [
       "Грамматика",
@@ -20928,7 +20928,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Phrasal verbs — money and shopping (кн. 61)"
+      "ought to · had better · be allowed to · needn't · don't have to · mustn't · open a bank account · borrow money · set aside · cut down on · pay back · splash out · get by · come to · chip in · shop around · sell out · rip off"
      ],
      [
       "Грамматика",
@@ -20954,7 +20954,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "treasure · be worth · give away · gold bar · customs · act of kindness · well-off · must have been · can't have had · might have forgotten · cryptocurrency · remain anonymous"
      ],
      [
       "Грамматика",
@@ -20980,7 +20980,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank + Writing bank: useful language"
+      "in the background · at the top · one similarity between · it looks as if · I'm not sure but · let me think · frankly · fortunately · not only … but also · at that moment · if I were you · make out"
      ],
      [
       "Грамматика",
@@ -21110,7 +21110,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Parts of the body · Health and medical care"
+      "forehead · ankle · kidney · liver · lungs · recover from · waist · A and E · fracture · painkiller · physiotherapy · infectious · injection · prescription · symptom · pick up · from scratch · lethal · relieve pain · side effects"
      ],
      [
       "Грамматика",
@@ -21136,7 +21136,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Idioms — health and illness (кн. 73)"
+      "unless · provided that · providing · in case · the picture of health · up and about · pull through · black out · back on your feet · keep in shape · on top of the world · come down with · full of beans · on your last legs · out of shape · under the weather"
      ],
      [
       "Грамматика",
@@ -21162,7 +21162,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "flexibility · strength · breathing · make fun of · sweat · scuba diving · afraid of heights · would have begun · I wish · if only · think up · balanced diet · put on weight · junk food"
      ],
      [
       "Грамматика",
@@ -21188,7 +21188,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank: useful language"
+      "the best option is · a better option than · shall we choose · go for · try out · therefore · to my mind · in addition · all in all · in contrast · in spite of · as a result"
      ],
      [
       "Грамматика",
@@ -21266,7 +21266,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Words connected with film, fiction and music · Adjectives to use in reviews"
+      "lyrics · make it · track · release · gig · plot · sequel · villain · star in · clichéd · gripping · hilarious · intriguing · predictable · stunning · rave reviews · all set · give up on · on the lookout for · whodunnit"
      ],
      [
       "Грамматика",
@@ -21292,7 +21292,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Compound nouns (кн. 87)"
+      "the day before · the following month · that night · wonder whether · want to know · best-selling · screenplay · blockbuster · box office · breakthrough · cliffhanger · drawback · feedback · masterpiece · outcome · sell-out · soundtrack · turnout"
      ],
      [
       "Грамматика",
@@ -21318,7 +21318,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "fan fiction · adaptation · publisher · bestseller · warn · remind · claim · admit · deny · persuade · insist on · accuse somebody of · congratulate somebody on · criticise somebody for"
      ],
      [
       "Грамматика",
@@ -21344,7 +21344,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank: useful language"
+      "I'm totally convinced · for instance · such as · it's time · diversity · narrator · fast-moving · moving · convincing · both … and · neither … nor · thought-provoking"
      ],
      [
       "Грамматика",
@@ -21422,7 +21422,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Natural disasters and extreme weather · Words connected with natural disasters"
+      "avalanche · blizzard · downpour · drought · gale · heatwave · torrential rain · volcanic eruption · aftershock · casualty · debris · devastating · put out · aid · supply · molten lava · relief worker · quadruple · inflatable · ultimate aim"
      ],
      [
       "Грамматика",
@@ -21448,7 +21448,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Prepositional verbs (кн. 99)"
+      "be hit by · be caused by · wildfire · landslide · flash flooding · tremor · collapse · evacuate · survivor · rely on · protect from · belong to · apologise for · complain about · agree with · believe in · depend on · dream of · spend money on · arrive in"
      ],
      [
       "Грамматика",
@@ -21474,7 +21474,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "head towards · tragedy · forecast · seawall · issue a warning · witness · it is said that · it is believed that · it was reported that · is said to be · is known to have · rescue dog · sixth sense"
      ],
      [
       "Грамматика",
@@ -21500,7 +21500,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank: useful language"
+      "pie chart · the majority · decrease · steadily · sharply · triple · halve · fluctuate · even though · consequently · moreover · bear in mind"
      ],
      [
       "Грамматика",
@@ -21578,7 +21578,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Technology and IT · Adjectives to describe technology"
+      "external hard drive · pen-drive · satnav · smart speaker · webcam · wireless charger · wireless network · brittle · chunky · cutting-edge · durable · high-resolution · waterproof · clickbait · landline · firewall · storage · stem from · lifespan · bulletproof"
      ],
      [
       "Грамматика",
@@ -21604,7 +21604,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Phrasal verbs — technology and computers (кн. 113)"
+      "whose · which · tracking device · lightweight · stream · take part in · screen time · multi-tasking · run out of power · pick up a signal · pop up · back up · run on · log on · go off · zoom in · scroll down · key in"
      ],
      [
       "Грамматика",
@@ -21630,7 +21630,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "store data · weakness · common sense · cybercrime · stop to do · stop doing · remember to do · remember doing · forget to do · forget doing · multitask · put pressure on · have an effect on"
      ],
      [
       "Грамматика",
@@ -21656,7 +21656,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank: useful language"
+      "are you with me? · in other words · what I mean is · are you saying that · go over · get at · tournament · outline · up to date · a large number of · without doubt · main recommendation"
      ],
      [
       "Грамматика",
@@ -21734,7 +21734,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "News sections · Words frequently used in news headlines"
+      "environmental issues · features · obituaries · gossip · showbiz · trending topics · have your say · axe · back · blast · clash · plea · pledge · probe · riddle · spark · blaze · boost · endure · divisive"
      ],
      [
       "Грамматика",
@@ -21760,7 +21760,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Developing vocabulary: Collocations connected with the news (кн. 125)"
+      "was going to · was about to · be in for · carry out · ban · front-page news · make the headlines · item of news · chief editor · take out a subscription · issue · hot off the press · breaking news · broadcast · news bulletin · keep informed · newsflash · hold a press conference · sensationalist story · turn of events"
      ],
      [
       "Грамматика",
@@ -21786,7 +21786,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Лексика юнита в аудировании"
+      "fake news · citizen journalism · bias · genuine · controversial · get the facts right · break a story · manipulate · aren't I? · I wonder if · have you any idea · can I ask · suspicious · shoplifter"
      ],
      [
       "Грамматика",
@@ -21812,7 +21812,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Speaking bank: useful language"
+      "quality newspaper · tabloid · broadsheet · you can't deny that · there's no denying that · I accept that · having said that · even so · let's not forget · craze · latest trend · remake"
      ],
      [
       "Грамматика",
