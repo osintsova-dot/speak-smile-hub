@@ -16,7 +16,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Numbers 1–10, shapes, colours, days of the week"
+      "hello · What's your name? · one · two · three · four · five · six · seven · eight · nine · ten"
      ],
      [
       "Грамматика / Фразы",
@@ -50,7 +50,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Hello/Goodbye. What's your name? I'm (Jake)."
+      "What's this? · circle · oval · rectangle · square · triangle · green · red · orange · blue · brown · yellow"
      ],
      [
       "Грамматика / Фразы",
@@ -84,7 +84,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Classroom objects: pencil, book, bag, ruler, rubber, crayon, pencil case, sharpener"
+      "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday · What day is it? · week · bike"
      ],
      [
       "Грамматика / Фразы",
@@ -118,7 +118,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Classroom objects: pencil, book, bag, ruler, rubber, crayon, pencil case, sharpener, scissors, glue"
+      "book · pen · rubber · pencil · ruler · crayon · sharpener · computer · school bag · pencil case · school · I'm ready"
      ],
      [
       "Грамматика / Фразы",
@@ -152,7 +152,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Classroom objects (revision) — grammar in context"
+      "Where's my …? · It's here. · Thank you. · Look! · Oh no!"
      ],
      [
       "Грамматика / Фразы",
@@ -186,7 +186,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "black · white · purple · dog · sad · teacher · classroom · put"
      ],
      [
       "Грамматика / Фразы",
@@ -220,7 +220,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "More classroom objects (PB p.12): shelf, cupboard, bin, desk, board, chair"
+      "shelf · cupboard · bin · desk · board · chair · in · on · under · Let's tidy up!"
      ],
      [
       "Грамматика / Фразы",
@@ -254,7 +254,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound r (red rabbit red ruler) · Culture: first day of school · Literacy: a poem"
+      "Phonics: consonant sound r (red rabbit red ruler) · Culture: first day of school · Literacy: a poem — слова урока: rabbit · floor · listen · play music · clap · rules · sit down · Put your hand up"
      ],
      [
       "Грамматика / Фразы",
@@ -356,7 +356,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Toys: bike, ball, kite, doll, train, car, robot, teddy bear, game, skateboard"
+      "ball · train · car · doll · kite · robot · scooter · teddy · dinosaur · computer game · Happy birthday! · present"
      ],
      [
       "Грамматика / Фразы",
@@ -390,7 +390,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Toys (revision) — grammar in context"
+      "What is it? · Is it a …? · Yes, it is. · No, it isn't. · It's a … · fantastic"
      ],
      [
       "Грамматика / Фразы",
@@ -424,7 +424,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "race · wheels · motor · amazing · win · Ready, steady, go! · Wait for me! · Good idea!"
      ],
      [
       "Грамматика / Фразы",
@@ -458,7 +458,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives: big, small, old, new, long, short, fast, slow"
+      "big · small · old · new · fast · slow · What's your favourite toy? · My favourite toy is …"
      ],
      [
       "Грамматика / Фразы",
@@ -492,7 +492,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound s (six snakes slow scooter) · Culture: birthday traditions · Literacy: a card"
+      "Phonics: consonant sound s (six snakes slow scooter) · Culture: birthday traditions · Literacy: a card — слова урока: snakes · party · birthday cake · birthday card · candles · fancy dress · friends · Lots of love"
      ],
      [
       "Грамматика / Фразы",
@@ -594,7 +594,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Parts of the body: head, shoulders, arms, hands, legs, feet, eyes, ears, nose, mouth"
+      "head · legs · feet · toes · arms · ears · mouth · eyes · nose · fingers · body · This is me."
      ],
      [
       "Грамматика / Фразы",
@@ -628,7 +628,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Body parts (revision) — grammar in context"
+      "I've got · Look at me! · clown · I'm"
      ],
      [
       "Грамматика / Фразы",
@@ -662,7 +662,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "circus · acrobat · juggle · strong · hair · hand · Be careful! · Are you OK?"
      ],
      [
       "Грамматика / Фразы",
@@ -696,7 +696,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Describing hair (PB p.32 ex.1): long / short / blonde / brown / black / red hair; глаза (green/brown/blue) — через грамматику и песню"
+      "long · short · blonde · He's got · She's got · My friend has got · different"
      ],
      [
       "Грамматика / Фразы",
@@ -730,7 +730,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound h (Helen happy hippo hops) · Culture: circus · Literacy: a description"
+      "Phonics: consonant sound h (Helen happy hippo hops) · Culture: circus · Literacy: a description — слова урока: happy · hippo · face · angry · tired · cry · laugh · smile"
      ],
      [
       "Грамматика / Фразы",
@@ -832,7 +832,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food: chicken, pizza, rice, soup, salad, sandwiches, pasta, fish"
+      "eggs · meat · fish · chips · rice · fruit · cake · salad · chicken · ice cream · food · delicious"
      ],
      [
       "Грамматика / Фразы",
@@ -866,7 +866,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food (revision) — grammar in context"
+      "I like · I don't like · I love · What about you?"
      ],
      [
       "Грамматика / Фразы",
@@ -900,7 +900,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "I'm hungry. · table · waiter · real · chocolate · Here you are. · It's my favourite. · No problem."
      ],
      [
       "Грамматика / Фразы",
@@ -934,7 +934,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Fruit (PB p.44 + AB p.41): mangoes, coconuts, cherries, peaches, lemons, grapes"
+      "mango · grape · peach · cherry · lemon · coconut · Do you like …? · Yes, I do. · No, I don't."
      ],
      [
       "Грамматика / Фразы",
@@ -968,7 +968,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound j (Jim juggles jam juice jelly) · Culture: food around the world · Literacy: a recipe"
+      "Phonics: consonant sound j (Jim juggles jam juice jelly) · Culture: food around the world · Literacy: a recipe — слова урока: jam · juice · jelly · bread · tomatoes · soup · pasta · vegetables"
      ],
      [
       "Грамматика / Фразы",
@@ -1138,7 +1138,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Farm animals: cow, horse, sheep, pig, duck, hen, goat, donkey, rabbit, dog"
+      "bird · cat · cow · duck · frog · goat · horse · mouse · sheep · farm · animals"
      ],
      [
       "Грамматика / Фразы",
@@ -1172,7 +1172,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Farm animals (revision) — grammar in context"
+      "Can you see …? · Yes, I can. · No, I can't. · What colour is it?"
      ],
      [
       "Грамматика / Фразы",
@@ -1206,7 +1206,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "magic · stop · bell · again · now · Bad luck!"
      ],
      [
       "Грамматика / Фразы",
@@ -1240,7 +1240,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions (PB p.54): fly, swim, run, walk, climb, jump"
+      "fly · swim · run · walk · climb · jump · can · can't"
      ],
      [
       "Грамматика / Фразы",
@@ -1274,7 +1274,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound sh (shush shout sheep) · Culture: farm life · Literacy: a fact file"
+      "Phonics: consonant sound sh (shush shout sheep) · Culture: farm life · Literacy: a fact file — слова урока: shout · Shush! · It's my turn · farmer · feed · garden · carrots · What am I?"
      ],
      [
       "Грамматика / Фразы",
@@ -1376,7 +1376,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Playground objects: slide, swing, roundabout, seesaw, climbing frame, bench, pond, fountain"
+      "swing · slide · seesaw · roundabout · climbing frame · grass · flower · tree · bush · rock · park · play"
      ],
      [
       "Грамматика / Фразы",
@@ -1410,7 +1410,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Playground (revision) — grammar in context"
+      "He's · She's · sister · brother · I'm lost. · Come on!"
      ],
      [
       "Грамматика / Фразы",
@@ -1444,7 +1444,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "hide and seek · Ready or not · Here I come! · playground · I don't know. · Got you! · sorry"
      ],
      [
       "Грамматика / Фразы",
@@ -1478,7 +1478,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Предлоги места + «Where are they?» с опорой tree / grass / flowers / bush / rocks (PB p.64)"
+      "behind · near · in front of · next to · between · Where are they? · They're · hide · Let's play again!"
      ],
      [
       "Грамматика / Фразы",
@@ -1512,7 +1512,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound w (Wally worm washes windows) · Culture: parks around the world · Literacy: a poem"
+      "Phonics: consonant sound w (Wally worm washes windows) · Culture: parks around the world · Literacy: a poem — слова урока: worm · window · pond · zip wire · seeds · pot · plants · grow"
      ],
      [
       "Грамматика / Фразы",
@@ -1614,7 +1614,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in town: zoo, sweet shop, park, library, school, hospital, supermarket, bus station"
+      "zoo · sweet shop · café · toyshop · bookshop · hospital · restaurant · cinema · swimming pool · supermarket · town · stand up"
      ],
      [
       "Грамматика / Фразы",
@@ -1648,7 +1648,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places (revision) — grammar in context"
+      "There's a … · There are … · Welcome to … · sweets · Great!"
      ],
      [
       "Грамматика / Фразы",
@@ -1682,7 +1682,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "treasure map · bone · steps · count · cross the road · look for · explore · How many …?"
      ],
      [
       "Грамматика / Фразы",
@@ -1716,7 +1716,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Transport (PB p.76): bus, boat, motorbike, train, helicopter, lorry + Numbers 11–20"
+      "eleven · twelve · thirteen · fourteen · fifteen · sixteen · seventeen · eighteen · nineteen · twenty"
      ],
      [
       "Грамматика / Фразы",
@@ -1750,7 +1750,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound z (lazy zebra zoo) · Culture: towns around the world · Literacy: a postcard"
+      "Phonics: consonant sound z (lazy zebra zoo) · Culture: towns around the world · Literacy: a postcard — слова урока: zebra · bus · motorbike · helicopter · lorry · lazy · cheese · apples"
      ],
      [
       "Грамматика / Фразы",
@@ -1840,7 +1840,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Clothes: T-shirt, shorts, jeans, dress, skirt, jumper, coat, hat, shoes, boots"
+      "sweater · shoes · T-shirt · skirt · sun hat · trainers · shirt · swimsuit · shorts · trousers · today"
      ],
      [
       "Грамматика / Фразы",
@@ -1870,7 +1870,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Clothes (revision) — grammar in context"
+      "What are you wearing? · I'm wearing · cold · hot · Hurry up! · I'm coming."
      ],
      [
       "Грамматика / Фразы",
@@ -1900,7 +1900,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "lake · dangerous · It's raining. · sunny · windy · water · What a pity! · boat"
      ],
      [
       "Грамматика / Фразы",
@@ -1930,7 +1930,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Outdoor activities (PB p.86): sail a boat, ride a horse, play the guitar, play volleyball, sing songs (+ swimming — повторение)"
+      "sail a boat · ride a horse · play the guitar · play volleyball · sing songs · What's … doing? · having fun · forest · camping · in the sun"
      ],
      [
       "Грамматика / Фразы",
@@ -1960,7 +1960,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound v (Vicky vet loves volleyball) · Culture: camping · Literacy: a diary"
+      "Phonics: consonant sound v (Vicky vet loves volleyball) · Culture: camping · Literacy: a diary — слова урока: vet · camel · tents · sleeping bags · scary · funny · beautiful · See you soon"
      ],
      [
       "Грамматика / Фразы",
@@ -2050,7 +2050,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Daily routines: wake up, have breakfast, go to school, have lunch, do homework, have dinner, have a bath, go to bed"
+      "get up · wash my face · brush my teeth · comb my hair · have a shower · get dressed · make my bed · go to school · go to bed · sleep"
      ],
      [
       "Грамматика / Фразы",
@@ -2080,7 +2080,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Daily routines (revision) — grammar in context"
+      "every day · Me, too. · Are you ready? · Yes, I am. · Let's play!"
      ],
      [
       "Грамматика / Фразы",
@@ -2110,7 +2110,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "wobbly tooth · pillow · champion · tomorrow · incredible · What's the matter? · Good morning. · Don't worry."
      ],
      [
       "Грамматика / Фразы",
@@ -2140,7 +2140,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Meal times: breakfast, lunch, dinner, snack + time expressions: in the morning/afternoon/evening"
+      "breakfast · lunch · dinner · snack · in the morning · in the afternoon · in the evening · at night · I have …"
      ],
      [
       "Грамматика / Фразы",
@@ -2170,7 +2170,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound th (three thin bath Thursday) · Culture: daily routines around the world · Literacy: a poem"
+      "Phonics: consonant sound th (three thin bath Thursday) · Culture: daily routines around the world · Literacy: a poem — слова урока: thin · bath · tigers · Tooth Fairy · money · moon · stars · goodbye"
      ],
      [
       "Грамматика / Фразы",
@@ -2397,7 +2397,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Level 1 vocabulary review: animals, toys, classroom objects, places, clothes, food, shapes, numbers 1–20"
+      "school bag · ready · listen · sing · speak English · read · write · What's his name? · What's her name? · animal · toy · shape"
      ],
      [
       "Грамматика / Фразы",
@@ -2423,7 +2423,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School subjects: Maths, English, Music, PE, ICT, Arts and Crafts, Science, Spanish"
+      "Maths · English · Music · PE · ICT · Arts and Crafts · Science · Spanish · favourite subject · What's yours?"
      ],
      [
       "Грамматика / Фразы",
@@ -2449,7 +2449,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "The alphabet: a–z"
+      "alphabet · spell · How do you spell…? · Well done! · sunny · cloudy · raining · stormy · hot · thirsty · wet · bell"
      ],
      [
       "Грамматика / Фразы",
@@ -2475,7 +2475,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports: football, basketball, tennis, baseball, skateboarding, cycling, volleyball, rollerblading, hockey, swimming"
+      "football · basketball · tennis · baseball · skateboarding · cycling · volleyball · rollerblading · hockey · swimming · indoors · outdoors"
      ],
      [
       "Грамматика / Фразы",
@@ -2501,7 +2501,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports (revision) — grammar in context"
+      "play tennis · go rollerblading · Do you play…? · Yes, I do. · No, I don't. · goggles"
      ],
      [
       "Грамматика / Фразы",
@@ -2527,7 +2527,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language: I play baseball. / Molly plays tennis on Monday."
+      "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · What a mess! · football boots"
      ],
      [
       "Грамматика / Фразы",
@@ -2553,7 +2553,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions: throw, catch, kick, hit, bounce, pass"
+      "hit · jump · kick · bounce · throw · catch · throws the ball · catches the ball · superstar · like the wind"
      ],
      [
       "Грамматика / Фразы",
@@ -2579,7 +2579,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ai/ay (snails, play, rain, day) · Culture: Sports Day · Literacy: a poem"
+      "Phonics: ai/ay (snails, play, rain, day) · Culture: Sports Day · Literacy: a poem — слова урока: snail · rain · day · Sunday · Sports Day · race · spoon · sack"
      ],
      [
       "Грамматика / Фразы",
@@ -2657,7 +2657,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food: yogurt, apple, potatoes, sweets, lemon, carrots, bread, cheese, grapes, orange"
+      "bread · pineapples · carrots · potatoes · green beans · tomatoes · yoghurt · sweets · peaches · lemons · go shopping · buy"
      ],
      [
       "Грамматика / Фразы",
@@ -2683,7 +2683,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food (revision) — grammar in context"
+      "Can I have…? · Here you are. · Can I help you? · Yes, of course. · some bread · delicious"
      ],
      [
       "Грамматика / Фразы",
@@ -2709,7 +2709,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "naughty · parrot · shop · shopping list · money · breakfast · lunch · dinner"
      ],
      [
       "Грамматика / Фразы",
@@ -2735,7 +2735,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Numbers 10–50: ten, twenty, thirty, forty, fifty + prices"
+      "ten · twenty · thirty · forty · fifty · How much is this? · How much are these? · cent · I'll take it. · Great!"
      ],
      [
       "Грамматика / Фразы",
@@ -2761,7 +2761,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ee/ea (queen, jean, eats, meat) · Culture: Pancake Day · Literacy: a recipe"
+      "Phonics: ee/ea (queen, jean, eats, meat) · Culture: Pancake Day · Literacy: a recipe — слова урока: queen · meat · sheep · cheese · pancake · flour · sugar · sandwich"
      ],
      [
       "Грамматика / Фразы",
@@ -2839,7 +2839,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Wild animals: elephant, giraffe, lion, tiger, monkey, snake, crocodile, penguin, lizard, hippo"
+      "crocodile · lion · snake · monkey · penguin · elephant · lizard · giraffe · hippo · tiger · wild animal · dangerous"
      ],
      [
       "Грамматика / Фразы",
@@ -2865,7 +2865,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Wild animals (revision) — grammar in context"
+      "Has it got…? · Yes, it has. · No, it hasn't. · Have they got…? · big ears · It's my turn."
      ],
      [
       "Грамматика / Фразы",
@@ -2891,7 +2891,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "mysterious · egg · zoo · long neck · feathers · baby animal · lost · You're welcome."
      ],
      [
       "Грамматика / Фразы",
@@ -2917,7 +2917,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Animal body parts: tail, wings, beak, claws, fur, shell, spots, stripes"
+      "body · teeth · face · wings · tail · beak · It hasn't got… · They haven't got… · They've got… · long tail"
      ],
      [
       "Грамматика / Фразы",
@@ -2943,7 +2943,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: oo/ui (kangaroo, goose, swimsuit, fruit, juice, pool) · Culture: Garden wildlife · Literacy: fact files"
+      "Phonics: oo/ui (kangaroo, goose, swimsuit, fruit, juice, pool) · Culture: Garden wildlife · Literacy: fact files — слова урока: kangaroo · goose · swimsuit · fruit juice · pool · hedgehog · fox · squirrel"
      ],
      [
       "Грамматика / Фразы",
@@ -3021,7 +3021,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Features of a nature trail: hill, path, pond, bridge, stream, waterfall, cave, forest, field, mountain"
+      "forest · hill · grass · river · leaves · lake · sand · road · path · bridge · nature trail · walk"
      ],
      [
       "Грамматика / Фразы",
@@ -3047,7 +3047,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Nature trail vocabulary (revision) — grammar in context"
+      "What are you doing? · I'm climbing. · Are you running? · Yes, I am. · No, I'm not. · Can you guess?"
      ],
      [
       "Грамматика / Фразы",
@@ -3073,7 +3073,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "cycle path · Good idea! · crazy · What's the matter? · chasing · Come here! · Catch him! · spines"
      ],
      [
       "Грамматика / Фразы",
@@ -3099,7 +3099,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prepositions of movement (урок 28): up, down, along, across"
+      "up · down · along · across · up the hill · down the hill · along the path · across the bridge · What's he doing? · What's she doing?"
      ],
      [
       "Грамматика / Фразы",
@@ -3125,7 +3125,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: or/al (horse, shorts, walks, talks, storm) · Culture: Forest schools · Literacy: an adventure story"
+      "Phonics: or/al (horse, shorts, walks, talks, storm) · Culture: Forest schools · Literacy: an adventure story — слова урока: horse · shorts · talk · storm · den · treasure · map · cave"
      ],
      [
       "Грамматика / Фразы",
@@ -3255,7 +3255,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Action verbs: skating, skiing, sledging, snowboarding, making a snowman, having a snowball fight, ice fishing, playing ice hockey"
+      "drink · skate · wave · smile · dance · make a snowman · eat · take a photo · play · listen to music · ice · hot chocolate"
      ],
      [
       "Грамматика / Фразы",
@@ -3281,7 +3281,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions (revision) — grammar in context"
+      "We're skating. · Are you dancing? · Yes, we are. · No, we aren't. · Look at us! · Quickly!"
      ],
      [
       "Грамматика / Фразы",
@@ -3307,7 +3307,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "tummy · It's snowing. · sledge · alive · Come back! · go sledging · This is fun! · scarf"
      ],
      [
       "Грамматика / Фразы",
@@ -3333,7 +3333,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives: tall, short, fat, thin, clean, dirty, old, new, long, short"
+      "fat · thin · short · tall · clean · dirty · What are they doing? · I don't know. · I think so! · stones"
      ],
      [
       "Грамматика / Фразы",
@@ -3359,7 +3359,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ow/oa (snowman, goat, coat, row, yellow, boat, rainbow) · Culture: Winter activities · Literacy: a fable"
+      "Phonics: ow/oa (snowman, goat, coat, row, yellow, boat, rainbow) · Culture: Winter activities · Literacy: a fable — слова урока: goat · coat · row · boat · rainbow · ice rink · ant · grasshopper"
      ],
      [
       "Грамматика / Фразы",
@@ -3437,7 +3437,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Seasonal activities: plant seeds, pick flowers, go to the beach, collect leaves, open presents, celebrate Halloween, go sledging, make a snowman"
+      "smell flowers · plant seeds · finish school · go to the beach · eat chestnuts · celebrate Halloween · wear warm clothes · open presents · spring · summer · autumn · winter"
      ],
      [
       "Грамматика / Фразы",
@@ -3463,7 +3463,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Seasonal activities (revision) — grammar in context"
+      "What do they do? · in summer · Yes, they do. · No, they don't. · postcard · cousin"
      ],
      [
       "Грамматика / Фразы",
@@ -3489,7 +3489,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "season · project · Be careful! · impossible · wheel · suddenly · What's happening? · poster"
      ],
      [
       "Грамматика / Фразы",
@@ -3515,7 +3515,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ordinal numbers: 1st–31st (first, second, third…)"
+      "first · second · third · fourth · fifth · ninth · twelfth · twentieth · When's your birthday? · My birthday is on…"
      ],
      [
       "Грамматика / Фразы",
@@ -3541,7 +3541,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ur/ir (purple, turtle, birthday, first, third) · Culture: Seasonal festivals · Literacy: a traditional rhyme"
+      "Phonics: ur/ir (purple, turtle, birthday, first, third) · Culture: Seasonal festivals · Literacy: a traditional rhyme — слова урока: purple · turtle · birthday · festival · joke · parade · turkey · Christmas"
      ],
      [
       "Грамматика / Фразы",
@@ -3619,7 +3619,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Rooms in the house: house, flat, hall, living room, kitchen, bathroom, bedroom, dining room, garage, garden"
+      "flat · house · living room · kitchen · bathroom · bedroom · dining room · hall · garden · garage · floor · shut the door"
      ],
      [
       "Грамматика / Фразы",
@@ -3645,7 +3645,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Rooms (revision) — grammar in context"
+      "There's a… · There are… · There isn't a… · There aren't any… · plants · Come in."
      ],
      [
       "Грамматика / Фразы",
@@ -3671,7 +3671,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "haunted house · ghost · witch · skeleton · scared · sofa · armchair · mirror"
      ],
      [
       "Грамматика / Фразы",
@@ -3697,7 +3697,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Objects: watch, phone, tablet, keys, glasses, umbrella + possessive pronouns mine/yours/his/hers"
+      "camera · clock · radio · box · phone · watch · Whose is this? · mine · yours · hers"
      ],
      [
       "Грамматика / Фразы",
@@ -3723,7 +3723,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ow/ou (brown, cow, loud, mouse, around, house) · Culture: Bedrooms · Literacy: a play script"
+      "Phonics: ow/ou (brown, cow, loud, mouse, around, house) · Culture: Bedrooms · Literacy: a play script — слова урока: cow · loud · mouse · around · bookcase · guitar · board games · pumpkin"
      ],
      [
       "Грамматика / Фразы",
@@ -3801,7 +3801,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a town (урок 55): baker's, chemist's, car park, bus station, train station, bank, post office, museum, park, police station"
+      "baker's · fire station · police station · car park · bank · post office · chemist's · bus station · train station · museum · town"
      ],
      [
       "Грамматика / Фразы",
@@ -3827,7 +3827,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places (revision) — grammar in context"
+      "Is there a…? · Yes, there is. · No, there isn't. · Are there any…? · cinema · dinosaur"
      ],
      [
       "Грамматика / Фразы",
@@ -3853,7 +3853,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "dark · film · Remember! · in front of · near here · It's this way. · next to · hungry"
      ],
      [
       "Грамматика / Фразы",
@@ -3879,7 +3879,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Directions: turn left/right, go straight on, go past, go over, take the first/second turning"
+      "go straight on · turn left · turn right · from here to there · How do I get…? · Which way?"
      ],
      [
       "Грамматика / Фразы",
@@ -3905,7 +3905,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: y/igh (fly, light, night) · Culture: Emergency services · Literacy: an invitation"
+      "Phonics: y/igh (fly, light, night) · Culture: Emergency services · Literacy: an invitation — слова урока: fly · light · night · Excuse me. · police officer · firefighter · fire engine · invitation"
      ],
      [
       "Грамматика / Фразы",
@@ -3983,7 +3983,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday places: circus, theme park, chocolate factory, water park, castle, farm, beach, mountains, city, island"
+      "castle · circus · science museum · water park · funfair · chocolate factory · aquarium · sports centre · safari park · theatre · on holiday · dolphins"
      ],
      [
       "Грамматика / Фразы",
@@ -4009,7 +4009,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday places (revision) — grammar in context"
+      "Where were you? · yesterday · I was at… · Lucky you! · Fantastic!"
      ],
      [
       "Грамматика / Фразы",
@@ -4035,7 +4035,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "magic trip · summer holidays · I'm bored. · Me too. · tower · brilliant · That was fun! · We were at…"
      ],
      [
       "Грамматика / Фразы",
@@ -4061,7 +4061,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Irregular plural nouns (урок 65): man/men, woman/women, child/children + Who's that? / Who are those?"
+      "man · men · woman · women · child · children · Who's that? · Who are those…? · aunt · uncle"
      ],
      [
       "Грамматика / Фразы",
@@ -4087,7 +4087,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: ear/air (bear, pear, stairs, funfair) · Culture: Summer holidays · Literacy: a diary"
+      "Phonics: ear/air (bear, pear, stairs, funfair) · Culture: Summer holidays · Literacy: a diary — слова урока: bear · pear · stairs · maze · hide and seek · butterfly · diary · roller coaster"
      ],
      [
       "Грамматика / Фразы",
@@ -4274,7 +4274,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "The alphabet a–z · Numbers 1–100 · revision of Level 2 vocabulary"
+      "lighthouse · welcome · flat · town · new home · grandparents · little sister · live with · years old · free-time activities · types of transport · places in a town"
      ],
      [
       "Грамматика / Фразы",
@@ -4300,7 +4300,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Activities: singing, swimming, skateboarding, making models, painting, dancing"
+      "dancing · singing · cycling · reading · skateboarding · playing tennis · making models · swimming · like · love · explore · next to"
      ],
      [
       "Грамматика / Фразы",
@@ -4326,7 +4326,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "secret message · break the code · password · box · be careful · scientist · noise · screen · adventure · travel blog · letter · spell"
      ],
      [
       "Грамматика / Фразы",
@@ -4352,7 +4352,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a school: classroom, gym, library, playground, music room, computer room, canteen, science lab, art room, hall"
+      "gym · corridor · computer room · football pitch · school hall · playground · library · bike stand · music room · basketball court · canteen · vegetable garden · go online · hang my coat"
      ],
      [
       "Грамматика / Фразы",
@@ -4378,7 +4378,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a school (revision) — grammar in context"
+      "do gymnastics · use a computer · play with your friends · read books · behind the school"
      ],
      [
       "Грамматика / Фразы",
@@ -4404,7 +4404,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "first lesson · what's the matter · don't worry · break time · swimming pool · kick your legs · difficult · at the bottom"
      ],
      [
       "Грамматика / Фразы",
@@ -4430,7 +4430,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School subjects: Maths, English, History, Geography, Science, Music, Art, PE, ICT, Drama"
+      "ICT · Geography · History · Arts and Crafts · PE · Drama · Maths · good at · brilliant at · not very good at"
      ],
      [
       "Грамматика / Фразы",
@@ -4456,7 +4456,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound j (giraffes jumping judo gym) · Culture: After-school activities in Ireland · Literacy: a poster"
+      "Phonics: consonant sound j (giraffes jumping judo gym) · Culture: After-school activities in Ireland · Literacy: a poster — слова урока: giraffe · judo · jump · timetable · club · rollerblades · traditional sport · tin whistle"
      ],
      [
       "Грамматика / Фразы",
@@ -4534,7 +4534,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Household chores: wash up, make the bed, lay the table, tidy up, take out the rubbish, feed the pets, water the plants, do the vacuuming"
+      "make my bed · lay the table · tidy up · clear the table · feed my pet · walk the dog · wash up · wash the car · cook dinner · water the plants · hoover the floor · dust · chores · busy day"
      ],
      [
       "Грамматика / Фразы",
@@ -4560,7 +4560,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Household chores (revision) — grammar in context"
+      "always · often · sometimes · never · it isn't fair · help at home"
      ],
      [
       "Грамматика / Фразы",
@@ -4586,7 +4586,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "secret tunnel · ghost · scary · curtain · dark · shadow · cave · practise the drums"
      ],
      [
       "Грамматика / Фразы",
@@ -4612,7 +4612,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Free-time activities: watch DVDs, play computer games, read comics, listen to music, ride a bike, do puzzles"
+      "watch DVDs · do puzzles · read comics · draw pictures · play computer games · play board games · how often · once a week · twice a week · every day"
      ],
      [
       "Грамматика / Фразы",
@@ -4638,7 +4638,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound ch (witch chops chicken kitchen) · Culture: Life on a Scottish island · Literacy: a fable"
+      "Phonics: consonant sound ch (witch chops chicken kitchen) · Culture: Life on a Scottish island · Literacy: a fable — слова урока: witch · chop · kitchen · fable · greedy · web · island · ferry"
      ],
      [
       "Грамматика / Фразы",
@@ -4716,7 +4716,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Health problems: headache, stomach ache, toothache, sore throat, cough, cold, temperature, feel dizzy, feel sick"
+      "headache · flu · stomach ache · temperature · earache · cut · cold · broken leg · cough · feel dizzy · sore throat · feel sick · not very well"
      ],
      [
       "Грамматика / Фразы",
@@ -4742,7 +4742,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Health problems (revision) — grammar in context"
+      "have got · feel · at home · oh dear · poor"
      ],
      [
       "Грамматика / Фразы",
@@ -4768,7 +4768,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "rescue · find out · hurt · vet · protect · skin · shout · tired"
      ],
      [
       "Грамматика / Фразы",
@@ -4794,7 +4794,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Healthy habits: be active, eat fruit and vegetables, drink water, sleep well, wash your hands, do exercise"
+      "go to bed early · go to bed late · eat healthy snacks · eat lots of sweets · be active · be lazy · must · mustn't · fit · healthy"
      ],
      [
       "Грамматика / Фразы",
@@ -4820,7 +4820,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound k (pink chameleon headache king stomach ache) · Culture: Sea animal rescue in Malta · Literacy: a quiz"
+      "Phonics: consonant sound k (pink chameleon headache king stomach ache) · Culture: Sea animal rescue in Malta · Literacy: a quiz — слова урока: chameleon · king · take some medicine · do sport · fizzy drinks · diver · plastic bag · rescue centre"
      ],
      [
       "Грамматика / Фразы",
@@ -4898,7 +4898,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Pizza toppings (12 по учебнику): cheese, olives, onions, mushrooms, tomatoes, peppers, ham, sweetcorn, pineapple, chicken, tuna, spinach"
+      "cheese · tuna · chillies · prawns · onions · mushrooms · olives · spinach · tomato sauce · sweetcorn · peppers · pineapple · toppings · delicious"
      ],
      [
       "Грамматика / Фразы",
@@ -4924,7 +4924,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food (revision) — grammar in context"
+      "would like · some · a lot of · lots of · anything else · here you are"
      ],
      [
       "Грамматика / Фразы",
@@ -4950,7 +4950,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "ingredients · mixture · enormous · slice of pizza · oven · bake · taste · first prize"
      ],
      [
       "Грамматика / Фразы",
@@ -4976,7 +4976,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives to describe food (6): sweet, savoury, plain, spicy, soft, crunchy"
+      "sweet · savoury · plain · spicy · soft · crunchy · prefer"
      ],
      [
       "Грамматика / Фразы",
@@ -5002,7 +5002,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound z (zebra sneezes cheese cherries) · Culture: Food in India · Literacy: shape poems"
+      "Phonics: consonant sound z (zebra sneezes cheese cherries) · Culture: Food in India · Literacy: shape poems — слова урока: zebra · sneeze · cherries · curry · shape poem · sticky · meal · nuts"
      ],
      [
       "Грамматика / Фразы",
@@ -5132,7 +5132,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sea animals: dolphin, shark, whale, seahorse, octopus, jellyfish, turtle, crab, starfish, seal"
+      "fish · turtle · crab · squid · shark · seahorse · whale · starfish · seal · jellyfish · dolphin · octopus · seaweed · sharp teeth"
      ],
      [
       "Грамматика / Фразы",
@@ -5158,7 +5158,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sea animals (revision) — grammar in context"
+      "smaller · bigger · faster · slower · longer · than"
      ],
      [
       "Грамматика / Фразы",
@@ -5184,7 +5184,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "aquarium · submarine · in the wild · hold tight · pirate ship · shiny · gold coins · rich"
      ],
      [
       "Грамматика / Фразы",
@@ -5210,7 +5210,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives to describe animals / people: big, small, fast, slow, dangerous, intelligent, friendly, beautiful, heavy, long"
+      "heavy · ugly · pretty · colourful · intelligent · dangerous · light · heavier · prettier · more dangerous"
      ],
      [
       "Грамматика / Фразы",
@@ -5236,7 +5236,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound w (why white whale wearing watch) · Culture: Activities in Hawaii · Literacy: a magazine article"
+      "Phonics: consonant sound w (why white whale wearing watch) · Culture: Activities in Hawaii · Literacy: a magazine article — слова урока: why · white · snail · shell · sharp claws · curled tail · coral reef · sandcastle"
      ],
      [
       "Грамматика / Фразы",
@@ -5314,7 +5314,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Water sports equipment (12): mask, swimsuit, water-skis, gloves, wetsuit, life jacket, surfboard, snorkel, flippers, helmet, kayak, paddle"
+      "flippers · wetsuit · mask · kayak · snorkel · helmet · life jacket · swimsuit · paddle · water-skis · surfboard · gloves · water sports · equipment"
      ],
      [
       "Грамматика / Фразы",
@@ -5340,7 +5340,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Water sports equipment (revision) — grammar in context"
+      "going to · go kayaking · go surfing · tomorrow · next week · at the weekend"
      ],
      [
       "Грамматика / Фразы",
@@ -5366,7 +5366,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "raft race · enter the race · rules · build · flag · tie · rope · good idea"
      ],
      [
       "Грамматика / Фразы",
@@ -5392,7 +5392,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adverbs of manner: quickly, slowly, badly, well, carefully, loudly, quietly, happily"
+      "quickly · slowly · well · badly · quietly · loudly · fast · warm up · stretch your arms · bend your knees"
      ],
      [
       "Грамматика / Фразы",
@@ -5418,7 +5418,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound k (black monkey kayaks quickly lake) · Culture: Extreme sports in New Zealand · Literacy: a letter"
+      "Phonics: consonant sound k (black monkey kayaks quickly lake) · Culture: Extreme sports in New Zealand · Literacy: a letter — слова урока: monkey · lake · sports camp · archery · rock climbing · mountain biking · extreme sport · brave"
      ],
      [
       "Грамматика / Фразы",
@@ -5496,7 +5496,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Household objects (12): armchair, fridge, mirror, wardrobe, sink, painting, bookcase, sofa, mat, bath, cooker, cupboard"
+      "armchair · fridge · mirror · wardrobe · sink · painting · bookcase · sofa · mat · bath · cooker · cupboard · mystery · tracks"
      ],
      [
       "Грамматика / Фразы",
@@ -5522,7 +5522,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Household objects (revision) — grammar in context"
+      "was · were · yesterday · last night · last week · whose"
      ],
      [
       "Грамматика / Фразы",
@@ -5548,7 +5548,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "missing · look for · clue · feather · magpie · nest · castle · marbles"
      ],
      [
       "Грамматика / Фразы",
@@ -5574,7 +5574,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Personal belongings: watch, earrings, ring, necklace, wallet, purse, keys, glasses, mobile phone, umbrella"
+      "earrings · bracelet · sunglasses · watch · keys · umbrella · memory · remember"
      ],
      [
       "Грамматика / Фразы",
@@ -5600,7 +5600,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound r (Ron robber writes red wrapper) · Culture: An underground town in Australia · Literacy: a script"
+      "Phonics: consonant sound r (Ron robber writes red wrapper) · Culture: An underground town in Australia · Literacy: a script — слова урока: robber · wrapper · necklace · police officer · hands up · underground · desert · blanket"
      ],
      [
       "Грамматика / Фразы",
@@ -5678,7 +5678,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "TV programmes: cartoon, the news, quiz show, documentary, sports programme, comedy, music programme, cookery programme, film, series"
+      "cartoon · quiz show · film · music programme · the news · talk show · documentary · the weather · game show · comedy programme · sports programme · advert · TV programmes"
      ],
      [
       "Грамматика / Фразы",
@@ -5704,7 +5704,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "TV programmes (revision) — grammar in context"
+      "did you watch · didn't · last weekend · guess · favourite programme"
      ],
      [
       "Грамматика / Фразы",
@@ -5730,7 +5730,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "teamwork · team · work together · winners · points · slide · slippery · hold hands"
      ],
      [
       "Грамматика / Фразы",
@@ -5756,7 +5756,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "More free-time activities: paint a picture, play board games, bake a cake, visit friends, walk the dog, tidy your room"
+      "play cards · climb a tree · skip · phone a friend · paint a picture · plant seeds · played · painted · climbed · phoned"
      ],
      [
       "Грамматика / Фразы",
@@ -5782,7 +5782,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound f (dolphin fished elephant phoned friend) · Culture: Activities in Hollywood · Literacy: a review"
+      "Phonics: consonant sound f (dolphin fished elephant phoned friend) · Culture: Activities in Hollywood · Literacy: a review — слова урока: elephant · review · channel · singer · famous · actor · special effects · red carpet"
      ],
      [
       "Грамматика / Фразы",
@@ -5860,7 +5860,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Attractions at festivals: fireworks, parade, costumes, big wheel, bouncy castle, face painting, food stalls, live music, dancing, balloons"
+      "band · toffee apple · parade · big wheel · fireworks · merry-go-round · ghost train · bumper cars · candyfloss · roller coaster · clown · costume · festival · celebrate"
      ],
      [
       "Грамматика / Фразы",
@@ -5886,7 +5886,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Attractions at festivals (revision) — grammar in context"
+      "went · rode · ate · drank · saw · wore"
      ],
      [
       "Грамматика / Фразы",
@@ -5912,7 +5912,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "surprise party · get ready · made a cake · decorate · hurry up · fell down · what a mess · fancy dress party"
      ],
      [
       "Грамматика / Фразы",
@@ -5938,7 +5938,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Telling the time: o'clock, half past, quarter past, quarter to, five past, ten to, twenty past nine"
+      "ten past three · twenty past one · twenty-five past eleven · twenty-five to four · ten to eight · five to twelve · a quarter past three · a quarter to four · half past four · what time"
      ],
      [
       "Грамматика / Фразы",
@@ -5964,7 +5964,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: consonant sound s (Cecil snake sang danced city celebration) · Culture: Canada Day celebrations · Literacy: an email"
+      "Phonics: consonant sound s (Cecil snake sang danced city celebration) · Culture: Canada Day celebrations · Literacy: an email — слова урока: snake · city · celebration · funfair · ribbons · concert · poet · lumberjack"
      ],
      [
       "Грамматика / Фразы",
@@ -6151,7 +6151,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Level 3 vocabulary review · Physical descriptions: short/long/blonde/curly hair, brown eyes, beard, moustache, freckles, glasses · Numbers 100–1000"
+      "scientist · ship · best friend · sea animal · water sport · free-time activity · wait for · What does he do? · How old is he? · like doing"
      ],
      [
       "Грамматика / Фразы",
@@ -6177,7 +6177,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Jobs and personal information review"
+      "blonde hair · moustache · ponytail · curly hair · freckles · beard · straight hair · wavy hair · look like · do puzzles"
      ],
      [
       "Грамматика / Фразы",
@@ -6203,7 +6203,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context · class rules"
+      "treasure hunt · present · cabin · mast · snorkel · code machine · look different · get off · class rules · take turns · work together · share"
      ],
      [
       "Грамматика / Фразы",
@@ -6229,7 +6229,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ingredients (12): flour, oil, nuts, biscuits, chocolate chips, sugar, salt, raisins, jam, butter, coconut, cream"
+      "flour · oil · nuts · biscuits · chocolate chips · sugar · salt · raisins · jam · butter · coconut · cream · ingredients · cupboard"
      ],
      [
       "Грамматика / Фразы",
@@ -6255,7 +6255,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ingredients (revision) — grammar in context"
+      "a lot of · some · a few · a little · How much · How many"
      ],
      [
       "Грамматика / Фразы",
@@ -6281,7 +6281,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "disaster · pan · pay attention · by mistake · oven · Never mind. · salty · piece"
      ],
      [
       "Грамматика / Фразы",
@@ -6307,7 +6307,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Verbs for cooking (6): stir, mix, chop, heat, pour, add"
+      "stir · mix · chop · heat · pour · add · need to · first · after that · finally"
      ],
      [
       "Грамматика / Фразы",
@@ -6333,7 +6333,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: i_e–ie (Spike likes rice Mike pies tie) · Culture: Street food in New York City · Literacy: a recipe"
+      "Phonics: i_e–ie (Spike likes rice Mike pies tie) · Culture: Street food in New York City · Literacy: a recipe — слова урока: rice · pie · tie · recipe · street food · pretzel · waffle · snack"
      ],
      [
       "Грамматика / Фразы",
@@ -6411,7 +6411,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives of character — оппозитные пары: tidy/untidy, confident/shy, active/lazy, friendly/unfriendly, quiet/noisy, kind/unkind"
+      "tidy · untidy · confident · shy · active · lazy · friendly · unfriendly · quiet · noisy · kind · unkind · What's she like?"
      ],
      [
       "Грамматика / Фразы",
@@ -6437,7 +6437,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives of character (revision) — grammar in context"
+      "was · were · wasn't · weren't · when I was young · What were you like?"
      ],
      [
       "Грамматика / Фразы",
@@ -6463,7 +6463,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "play a trick · wax museum · waxwork · torch · explore · adventurous · frighten · scared"
      ],
      [
       "Грамматика / Фразы",
@@ -6489,7 +6489,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Past activities (6): learn to walk, start nursery school, move house, get a pet, go on a plane, write a story"
+      "learn to walk · start nursery school · move house · get a pet · go on a plane · write a story · learnt · got · went · wrote"
      ],
      [
       "Грамматика / Фразы",
@@ -6515,7 +6515,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: y–ey (very noisy monkey lazy donkey key lorry chimney) · Culture: Famous Hawaiian people · Literacy: a biography / an autobiography"
+      "Phonics: y–ey (very noisy monkey lazy donkey key lorry chimney) · Culture: Famous Hawaiian people · Literacy: a biography / an autobiography — слова урока: donkey · key · lorry · chimney · biography · was born · diary · hard-working"
      ],
      [
       "Грамматика / Фразы",
@@ -6593,7 +6593,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prehistoric times (12): cave, basket, axe, spear, knife, bones, hammer, fire, bowl, tools, fossil, fur"
+      "cave · basket · axe · spear · knife · bones · hammer · fire · bowl · tools · fossil · fur · prehistoric times · hunt"
      ],
      [
       "Грамматика / Фразы",
@@ -6619,7 +6619,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prehistoric times (revision) — grammar in context"
+      "lived · wore · ate · made · What did they eat? · flint"
      ],
      [
       "Грамматика / Фразы",
@@ -6645,7 +6645,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "discovery · go kayaking · life jacket · helmet · Watch out! · waterfall · paddle · found"
      ],
      [
       "Грамматика / Фразы",
@@ -6671,7 +6671,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Animals from the past (6): sabre-toothed tiger, giant ground sloth, prehistoric armadillo, dodo, sabre-toothed squirrel, woolly mammoth"
+      "sabre-toothed tiger · giant ground sloth · prehistoric armadillo · dodo · sabre-toothed squirrel · woolly mammoth · could · couldn't · extinct · tusks"
      ],
      [
       "Грамматика / Фразы",
@@ -6697,7 +6697,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: aw–au (Paul draw claws Saul sauce paws) · Culture: Dinosaur fossils in Canada · Literacy: an encyclopaedia entry"
+      "Phonics: aw–au (Paul draw claws Saul sauce paws) · Culture: Dinosaur fossils in Canada · Literacy: an encyclopaedia entry — слова урока: claws · paws · sauce · dinosaur · herbivore · carnivore · enormous · cave painting"
      ],
      [
       "Грамматика / Фразы",
@@ -6775,7 +6775,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Objects in space: planet, star, comet, asteroid, rocket, satellite, telescope, astronaut, moon, meteorite"
+      "planets · comet · Mercury · Venus · Neptune · Jupiter · meteorite · rocket · astronaut · satellite · asteroid belt · rings · solar system · Earth"
      ],
      [
       "Грамматика / Фразы",
@@ -6801,7 +6801,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Objects in space (revision) — grammar in context"
+      "the biggest · the smallest · the hottest · the coldest · the closest · the furthest"
      ],
      [
       "Грамматика / Фразы",
@@ -6827,7 +6827,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "lighthouse · night sky · the brightest · shooting star · loud noise · telescope · starfish · living thing"
      ],
      [
       "Грамматика / Фразы",
@@ -6853,7 +6853,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives (6): shiny, expensive, modern, heavy, powerful, interesting"
+      "shiny · expensive · modern · heavy · powerful · interesting · the heaviest · the shiniest · the most expensive · the most powerful"
      ],
      [
       "Грамматика / Фразы",
@@ -6879,7 +6879,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: a_e–eigh (snake race space came eighth neigh sleigh) · Culture: An observatory in Australia · Literacy: a fact file"
+      "Phonics: a_e–eigh (snake race space came eighth neigh sleigh) · Culture: An observatory in Australia · Literacy: a fact file — слова урока: race · space · eighth · sleigh · gas giants · observatory · astronomer · dust"
      ],
      [
       "Грамматика / Фразы",
@@ -7009,7 +7009,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Free-time activities (12): go sailing, go bowling, have an ice lolly, have a picnic, go shopping, go hiking, have a barbecue, go camping, play board games, watch a film, ride a bike, go swimming"
+      "go sailing · go bowling · have an ice lolly · have a picnic · go shopping · go hiking · make a cake · go windsurfing · play table tennis · go horse riding · ride a mountain bike · have a barbecue · What shall we do?"
      ],
      [
       "Грамматика / Фразы",
@@ -7035,7 +7035,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Free-time activities (revision) — grammar in context"
+      "If it's sunny · If it's raining · windy · wet · dry · What a good idea!"
      ],
      [
       "Грамматика / Фразы",
@@ -7061,7 +7061,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "rainy day · Hurry up! · curtains · dangerous · musical instrument · glass · food colouring · music video"
      ],
      [
       "Грамматика / Фразы",
@@ -7087,7 +7087,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Musical instruments (6): drums, xylophone, keyboard, cymbals, tambourine, electric guitar"
+      "drums · xylophone · keyboard · cymbals · tambourine · electric guitar · I'd rather · Would you rather · than · rock band"
      ],
      [
       "Грамматика / Фразы",
@@ -7113,7 +7113,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: u_e–ue (huge mule tune barbecue statue) · Culture: A music festival in New Zealand · Literacy: a myth / a mythical creature"
+      "Phonics: u_e–ue (huge mule tune barbecue statue) · Culture: A music festival in New Zealand · Literacy: a myth / a mythical creature — слова урока: huge · mule · tune · statue · myth · mythical creature · music festival · bagpipes"
      ],
      [
       "Грамматика / Фразы",
@@ -7191,7 +7191,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Machines in our houses (12): washing machine, dishwasher, toaster, cooker, DVD player, blender, hairdryer, printer, microwave, fridge, tablet, hoover"
+      "washing machine · dishwasher · toaster · cooker · DVD player · blender · hairdryer · printer · microwave · fridge · tablet · hoover · machine · upstairs"
      ],
      [
       "Грамматика / Фразы",
@@ -7217,7 +7217,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Machines in our houses (revision) — grammar in context"
+      "is used for · are used for · keeping food cold · heating food · drying your hair · making toast"
      ],
      [
       "Грамматика / Фразы",
@@ -7243,7 +7243,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "boat race · battery · turn on · sail · solar power · coin · paperclip · wire"
      ],
      [
       "Грамматика / Фразы",
@@ -7269,7 +7269,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Materials (6): wool, cotton, leather, plastic, gold, silver"
+      "wool · cotton · leather · plastic · gold · silver · made of · What's it made of? · bracelet · earrings"
      ],
      [
       "Грамматика / Фразы",
@@ -7295,7 +7295,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: o_e–o (robot rolls home rose nose phone) · Culture: Robot competitions in the USA · Literacy: an advert"
+      "Phonics: o_e–o (robot rolls home rose nose phone) · Culture: Robot competitions in the USA · Literacy: an advert — слова урока: robot · roll · rose · advert · special offer · competition · medal · maze"
      ],
      [
       "Грамматика / Фразы",
@@ -7373,7 +7373,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a city: hotel, skyscraper, factory, office building, airport, shopping centre, stadium, bridge"
+      "library · airport · hotel · university · bowling alley · shopping centre · market · ice rink · art gallery · cinema · football stadium · adventure playground · football match · painting"
      ],
      [
       "Грамматика / Фразы",
@@ -7399,7 +7399,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a city (revision) — grammar in context"
+      "Will there be · there will be · there won't be · in the future · Yes, there will. · No, there won't."
      ],
      [
       "Грамматика / Фразы",
@@ -7425,7 +7425,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "science fiction · TV programme · asleep · spaceship · under the sea · chores · alien · lock the door"
      ],
      [
       "Грамматика / Фразы",
@@ -7451,7 +7451,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Transport (6): submarine, helicopter, hot-air balloon, motorbike, tram, underground"
+      "submarine · helicopter · hot-air balloon · motorbike · tram · underground · will · won't · have wings · live on the moon"
      ],
      [
       "Грамматика / Фразы",
@@ -7477,7 +7477,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: oy–oi (Joy oils joints Roy toy) · Culture: Transport in Hong Kong · Literacy: an acrostic poem"
+      "Phonics: oy–oi (Joy oils joints Roy toy) · Culture: Transport in Hong Kong · Literacy: an acrostic poem — слова урока: joint · wheels · acrostic poem · junk boat · double-decker · funicular railway · tourist · view"
      ],
      [
       "Грамматика / Фразы",
@@ -7555,7 +7555,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Jobs (12): chef, hairdresser, driver, photographer, dentist, waiter, nurse, carpenter, mechanic, artist, lawyer, vet"
+      "chef · hairdresser · driver · photographer · dentist · waiter · nurse · carpenter · mechanic · artist · lawyer · vet · job · fix"
      ],
      [
       "Грамматика / Фразы",
@@ -7581,7 +7581,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Jobs (revision) — grammar in context"
+      "have to · don't have to · Do you have to · wear a uniform · work at night · work very hard"
      ],
      [
       "Грамматика / Фразы",
@@ -7607,7 +7607,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "relative · want to be · lighthouse keeper · look after · lamp · aquarium · Sorry I'm late. · just in time"
      ],
      [
       "Грамматика / Фразы",
@@ -7633,7 +7633,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places of work (6): clinic, salon, garage, factory, workshop, office"
+      "clinic · salon · garage · factory · workshop · office · a person who · a place where · build · wood"
      ],
      [
       "Грамматика / Фразы",
@@ -7659,7 +7659,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: er–or (driver actor sailor baker) · Culture: Lighthouse keepers in Tasmania · Literacy: a newspaper article / an interview"
+      "Phonics: er–or (driver actor sailor baker) · Culture: Lighthouse keepers in Tasmania · Literacy: a newspaper article / an interview — слова урока: actor · sailor · baker · newspaper · space suit · Space Station · interview · safety"
      ],
      [
       "Грамматика / Фразы",
@@ -7737,7 +7737,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Countries (12): France, Italy, India, Morocco, Russia, Germany, China, Japan, Mexico, Portugal, Brazil, Romania"
+      "France · Italy · India · Morocco · Russia · Germany · China · Japan · Mexico · Portugal · Brazil · Romania · country · flag"
      ],
      [
       "Грамматика / Фразы",
@@ -7763,7 +7763,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Countries (revision) — grammar in context"
+      "Have you ever been · I've been to · I haven't been to · ever · Yes, I have. · No, I haven't."
      ],
      [
       "Грамматика / Фразы",
@@ -7789,7 +7789,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "camel · oasis · herbs and spices · stall · desert · comfortable · dates · have a nap"
      ],
      [
       "Грамматика / Фразы",
@@ -7815,7 +7815,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday activities (6): eat sushi, take a photo, see a whale, play cricket, buy a souvenir, visit a monument"
+      "eat sushi · take a photo · see a whale · play cricket · buy a souvenir · visit a monument · eaten · taken · seen · bought"
      ],
      [
       "Грамматика / Фразы",
@@ -7841,7 +7841,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Phonics: e–ea (seven heavy Mexican elephants feather bed) · Culture: What's England famous for? · Literacy: a travel brochure"
+      "Phonics: e–ea (seven heavy Mexican elephants feather bed) · Culture: What's England famous for? · Literacy: a travel brochure — слова урока: feather · Mexican · bounce · travel brochure · famous for · afternoon tea · royal family · tournament"
      ],
      [
       "Грамматика / Фразы",
@@ -8436,7 +8436,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Numbers 1–10, shapes, colours, days of the week (revision from Genki)"
+      "hello · What's your name? · one · two · three · four · five · six · seven · eight · nine · ten"
      ],
      [
       "Грамматика / Фразы",
@@ -8470,7 +8470,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Hello/Goodbye. What's your name? / I'm (Jake). Classroom language."
+      "What's this? · circle · oval · rectangle · square · triangle · green · red · orange · blue · brown · yellow"
      ],
      [
       "Грамматика / Фразы",
@@ -8504,7 +8504,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Where's my (pencil)? / It's here. / Put the (book) on the (shelf)."
+      "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · Sunday · What day is it? · week · bike"
      ],
      [
       "Грамматика / Фразы",
@@ -8538,7 +8538,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Classroom objects: pencil, book, bag, ruler, rubber, crayon, pencil case, sharpener, scissors, glue"
+      "book · pen · rubber · pencil · ruler · crayon · sharpener · computer · school bag · pencil case · school · I'm ready"
      ],
      [
       "Грамматика / Фразы",
@@ -8572,7 +8572,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Classroom objects (revision) — grammar in context"
+      "Where's my …? · It's here. · Thank you. · Look! · Oh no!"
      ],
      [
       "Грамматика / Фразы",
@@ -8606,7 +8606,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "black · white · purple · dog · sad · teacher · classroom · put"
      ],
      [
       "Грамматика / Фразы",
@@ -8640,7 +8640,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "More classroom objects (PB p.12): shelf, cupboard, bin, desk, board, chair + prepositions"
+      "shelf · cupboard · bin · desk · board · chair · in · on · under · Let's tidy up!"
      ],
      [
       "Грамматика / Фразы",
@@ -8742,7 +8742,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Toys: bike, ball, kite, doll, train, car, robot, teddy bear, game, skateboard"
+      "ball · train · car · doll · kite · robot · scooter · teddy · dinosaur · computer game · Happy birthday! · present"
      ],
      [
       "Грамматика / Фразы",
@@ -8776,7 +8776,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Toys (revision) — grammar in context"
+      "What is it? · Is it a …? · Yes, it is. · No, it isn't. · It's a … · fantastic"
      ],
      [
       "Грамматика / Фразы",
@@ -8810,7 +8810,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "race · wheels · motor · amazing · win · Ready, steady, go! · Wait for me! · Good idea!"
      ],
      [
       "Грамматика / Фразы",
@@ -8844,7 +8844,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives: big, small, old, new, long, short, fast, slow"
+      "big · small · old · new · fast · slow · What's your favourite toy? · My favourite toy is …"
      ],
      [
       "Грамматика / Фразы",
@@ -8946,7 +8946,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Parts of the body: head, shoulders, arms, hands, legs, feet, eyes, ears, nose, mouth"
+      "head · legs · feet · toes · arms · ears · mouth · eyes · nose · fingers · body · This is me."
      ],
      [
       "Грамматика / Фразы",
@@ -8980,7 +8980,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Body parts (revision) — grammar in context"
+      "I've got · Look at me! · clown · I'm"
      ],
      [
       "Грамматика / Фразы",
@@ -9014,7 +9014,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "circus · acrobat · juggle · strong · hair · hand · Be careful! · Are you OK?"
      ],
      [
       "Грамматика / Фразы",
@@ -9048,7 +9048,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Describing hair and eyes: long/short/curly hair, blue/brown eyes"
+      "long · short · blonde · He's got · She's got · My friend has got · different"
      ],
      [
       "Грамматика / Фразы",
@@ -9150,7 +9150,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food: chicken, pizza, rice, soup, salad, sandwiches, pasta, fish"
+      "eggs · meat · fish · chips · rice · fruit · cake · salad · chicken · ice cream · food · delicious"
      ],
      [
       "Грамматика / Фразы",
@@ -9184,7 +9184,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food (revision) — grammar in context"
+      "I like · I don't like · I love · What about you?"
      ],
      [
       "Грамматика / Фразы",
@@ -9218,7 +9218,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "I'm hungry. · table · waiter · real · chocolate · Here you are. · It's my favourite. · No problem."
      ],
      [
       "Грамматика / Фразы",
@@ -9252,7 +9252,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Fruit (PB p.44 + AB p.41): mangoes, coconuts, cherries, peaches, lemons, grapes"
+      "mango · grape · peach · cherry · lemon · coconut · Do you like …? · Yes, I do. · No, I don't."
      ],
      [
       "Грамматика / Фразы",
@@ -9354,7 +9354,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Farm animals: cow, horse, sheep, pig, duck, hen, goat, donkey, rabbit, dog"
+      "bird · cat · cow · duck · frog · goat · horse · mouse · sheep · farm · animals"
      ],
      [
       "Грамматика / Фразы",
@@ -9388,7 +9388,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Farm animals (revision) — grammar in context"
+      "Can you see …? · Yes, I can. · No, I can't. · What colour is it?"
      ],
      [
       "Грамматика / Фразы",
@@ -9422,7 +9422,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "magic · stop · bell · again · now · Bad luck!"
      ],
      [
       "Грамматика / Фразы",
@@ -9456,7 +9456,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions (PB p.54): fly, swim, run, walk, climb, jump + Genki actions revision"
+      "fly · swim · run · walk · climb · jump · can · can't"
      ],
      [
       "Грамматика / Фразы",
@@ -9558,7 +9558,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Playground: slide, swing, roundabout, seesaw, climbing frame, bench, pond"
+      "swing · slide · seesaw · roundabout · climbing frame · grass · flower · tree · bush · rock · park · play"
      ],
      [
       "Грамматика / Фразы",
@@ -9592,7 +9592,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Playground (revision) — grammar in context"
+      "He's · She's · sister · brother · I'm lost. · Come on!"
      ],
      [
       "Грамматика / Фразы",
@@ -9626,7 +9626,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "hide and seek · Ready or not · Here I come! · playground · I don't know. · Got you! · sorry"
      ],
      [
       "Грамматика / Фразы",
@@ -9660,7 +9660,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Предлоги места + «Where are they?» с опорой tree / grass / flowers / bush / rocks (PB p.64)"
+      "behind · near · in front of · next to · between · Where are they? · They're · hide · Let's play again!"
      ],
      [
       "Грамматика / Фразы",
@@ -9762,7 +9762,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places: zoo, sweet shop, park, library, school, hospital, supermarket, station"
+      "zoo · sweet shop · café · toyshop · bookshop · hospital · restaurant · cinema · swimming pool · supermarket · town · stand up"
      ],
      [
       "Грамматика / Фразы",
@@ -9792,7 +9792,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places (revision) — grammar in context"
+      "There's a … · There are … · Welcome to … · sweets · Great!"
      ],
      [
       "Грамматика / Фразы",
@@ -9822,7 +9822,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "treasure map · bone · steps · count · cross the road · look for · explore · How many …?"
      ],
      [
       "Грамматика / Фразы",
@@ -9852,7 +9852,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Transport (PB p.76): bus, boat, motorbike, train, helicopter, lorry + Numbers 11–20"
+      "eleven · twelve · thirteen · fourteen · fifteen · sixteen · seventeen · eighteen · nineteen · twenty"
      ],
      [
       "Грамматика / Фразы",
@@ -9942,7 +9942,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Clothes: T-shirt, shorts, jeans, dress, jumper, coat, hat, shoes, boots"
+      "sweater · shoes · T-shirt · skirt · sun hat · trainers · shirt · swimsuit · shorts · trousers · today"
      ],
      [
       "Грамматика / Фразы",
@@ -9972,7 +9972,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Clothes (revision) — grammar in context"
+      "What are you wearing? · I'm wearing · cold · hot · Hurry up! · I'm coming."
      ],
      [
       "Грамматика / Фразы",
@@ -10002,7 +10002,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "lake · dangerous · It's raining. · sunny · windy · water · What a pity! · boat"
      ],
      [
       "Грамматика / Фразы",
@@ -10032,7 +10032,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Outdoor activities (PB p.86): sail a boat, ride a horse, play the guitar, play volleyball, sing songs"
+      "sail a boat · ride a horse · play the guitar · play volleyball · sing songs · What's … doing? · having fun · forest · camping · in the sun"
      ],
      [
       "Грамматика / Фразы",
@@ -10122,7 +10122,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Daily routines: wake up, brush teeth, get dressed, have breakfast, go to school, have lunch, do homework, go to bed"
+      "get up · wash my face · brush my teeth · comb my hair · have a shower · get dressed · make my bed · go to school · go to bed · sleep"
      ],
      [
       "Грамматика / Фразы",
@@ -10152,7 +10152,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Daily routines (revision) — grammar in context"
+      "every day · Me, too. · Are you ready? · Yes, I am. · Let's play!"
      ],
      [
       "Грамматика / Фразы",
@@ -10182,7 +10182,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "wobbly tooth · pillow · champion · tomorrow · incredible · What's the matter? · Good morning. · Don't worry."
      ],
      [
       "Грамматика / Фразы",
@@ -10212,7 +10212,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Meal times: in the morning, in the afternoon, in the evening + food"
+      "breakfast · lunch · dinner · snack · in the morning · in the afternoon · in the evening · at night · I have …"
      ],
      [
       "Грамматика / Фразы",
@@ -10777,7 +10777,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Level 1 vocabulary review: animals, toys, classroom objects, places, clothes, food, shapes, numbers 1–20"
+      "school bag · ready · listen · sing · speak English · read · write · What's his name? · What's her name? · animal · toy · shape"
      ],
      [
       "Грамматика / Фразы",
@@ -10807,7 +10807,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "School subjects: Maths, English, Music, PE, ICT, Arts and Crafts, Science, Spanish"
+      "Maths · English · Music · PE · ICT · Arts and Crafts · Science · Spanish · favourite subject · What's yours?"
      ],
      [
       "Грамматика / Фразы",
@@ -10837,7 +10837,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "The alphabet: a–z"
+      "alphabet · spell · How do you spell…? · Well done! · sunny · cloudy · raining · stormy · hot · thirsty · wet · bell"
      ],
      [
       "Грамматика / Фразы",
@@ -10867,7 +10867,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports: football, basketball, tennis, baseball, skateboarding, cycling, volleyball, rollerblading, hockey, swimming"
+      "football · basketball · tennis · baseball · skateboarding · cycling · volleyball · rollerblading · hockey · swimming · indoors · outdoors"
      ],
      [
       "Грамматика / Фразы",
@@ -10897,7 +10897,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Sports (revision) — grammar in context"
+      "play tennis · go rollerblading · Do you play…? · Yes, I do. · No, I don't. · goggles"
      ],
      [
       "Грамматика / Фразы",
@@ -10927,7 +10927,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language: I play baseball. / Molly plays tennis on Monday."
+      "Monday · Tuesday · Wednesday · Thursday · Friday · Saturday · What a mess! · football boots"
      ],
      [
       "Грамматика / Фразы",
@@ -10957,7 +10957,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions: throw, catch, kick, hit, bounce, pass"
+      "hit · jump · kick · bounce · throw · catch · throws the ball · catches the ball · superstar · like the wind"
      ],
      [
       "Грамматика / Фразы",
@@ -11047,7 +11047,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food: yogurt, apple, potatoes, sweets, lemon, carrots, bread, cheese, grapes, orange"
+      "bread · pineapples · carrots · potatoes · green beans · tomatoes · yoghurt · sweets · peaches · lemons · go shopping · buy"
      ],
      [
       "Грамматика / Фразы",
@@ -11077,7 +11077,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Food (revision) — grammar in context"
+      "Can I have…? · Here you are. · Can I help you? · Yes, of course. · some bread · delicious"
      ],
      [
       "Грамматика / Фразы",
@@ -11107,7 +11107,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "naughty · parrot · shop · shopping list · money · breakfast · lunch · dinner"
      ],
      [
       "Грамматика / Фразы",
@@ -11137,7 +11137,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Numbers 10–50: ten, twenty, thirty, forty, fifty + prices"
+      "ten · twenty · thirty · forty · fifty · How much is this? · How much are these? · cent · I'll take it. · Great!"
      ],
      [
       "Грамматика / Фразы",
@@ -11227,7 +11227,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Wild animals: elephant, giraffe, lion, tiger, monkey, snake, crocodile, penguin, lizard, hippo"
+      "crocodile · lion · snake · monkey · penguin · elephant · lizard · giraffe · hippo · tiger · wild animal · dangerous"
      ],
      [
       "Грамматика / Фразы",
@@ -11257,7 +11257,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Wild animals (revision)"
+      "Has it got…? · Yes, it has. · No, it hasn't. · Have they got…? · big ears · It's my turn."
      ],
      [
       "Грамматика / Фразы",
@@ -11287,7 +11287,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "mysterious · egg · zoo · long neck · feathers · baby animal · lost · You're welcome."
      ],
      [
       "Грамматика / Фразы",
@@ -11317,7 +11317,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Animal body parts: tail, wings, beak, claws, fur, shell, spots, stripes"
+      "body · teeth · face · wings · tail · beak · It hasn't got… · They haven't got… · They've got… · long tail"
      ],
      [
       "Грамматика / Фразы",
@@ -11407,7 +11407,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Features: hill, path, pond, bridge, stream, waterfall, cave, forest, field, mountain"
+      "forest · hill · grass · river · leaves · lake · sand · road · path · bridge · nature trail · walk"
      ],
      [
       "Грамматика / Фразы",
@@ -11437,7 +11437,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Nature trail vocabulary (revision)"
+      "What are you doing? · I'm climbing. · Are you running? · Yes, I am. · No, I'm not. · Can you guess?"
      ],
      [
       "Грамматика / Фразы",
@@ -11467,7 +11467,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "cycle path · Good idea! · crazy · What's the matter? · chasing · Come here! · Catch him! · spines"
      ],
      [
       "Грамматика / Фразы",
@@ -11497,7 +11497,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Prepositions of movement (урок 28): up, down, along, across"
+      "up · down · along · across · up the hill · down the hill · along the path · across the bridge · What's he doing? · What's she doing?"
      ],
      [
       "Грамматика / Фразы",
@@ -11587,7 +11587,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Action verbs: skating, skiing, sledging, snowboarding, making a snowman, snowball fight, ice fishing, ice hockey"
+      "drink · skate · wave · smile · dance · make a snowman · eat · take a photo · play · listen to music · ice · hot chocolate"
      ],
      [
       "Грамматика / Фразы",
@@ -11617,7 +11617,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Actions (revision)"
+      "We're skating. · Are you dancing? · Yes, we are. · No, we aren't. · Look at us! · Quickly!"
      ],
      [
       "Грамматика / Фразы",
@@ -11647,7 +11647,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "tummy · It's snowing. · sledge · alive · Come back! · go sledging · This is fun! · scarf"
      ],
      [
       "Грамматика / Фразы",
@@ -11677,7 +11677,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Adjectives: tall, short, fat, thin, clean, dirty, old, new, long"
+      "fat · thin · short · tall · clean · dirty · What are they doing? · I don't know. · I think so! · stones"
      ],
      [
       "Грамматика / Фразы",
@@ -11767,7 +11767,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Seasonal activities: plant seeds, pick flowers, go to the beach, collect leaves, open presents, celebrate Halloween, go sledging, make a snowman"
+      "smell flowers · plant seeds · finish school · go to the beach · eat chestnuts · celebrate Halloween · wear warm clothes · open presents · spring · summer · autumn · winter"
      ],
      [
       "Грамматика / Фразы",
@@ -11797,7 +11797,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Seasonal activities (revision)"
+      "What do they do? · in summer · Yes, they do. · No, they don't. · postcard · cousin"
      ],
      [
       "Грамматика / Фразы",
@@ -11827,7 +11827,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "season · project · Be careful! · impossible · wheel · suddenly · What's happening? · poster"
      ],
      [
       "Грамматика / Фразы",
@@ -11857,7 +11857,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Ordinal numbers: 1st–31st (first, second, third…)"
+      "first · second · third · fourth · fifth · ninth · twelfth · twentieth · When's your birthday? · My birthday is on…"
      ],
      [
       "Грамматика / Фразы",
@@ -11947,7 +11947,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Rooms in the house: house, flat, hall, living room, kitchen, bathroom, bedroom, dining room, garage, garden"
+      "flat · house · living room · kitchen · bathroom · bedroom · dining room · hall · garden · garage · floor · shut the door"
      ],
      [
       "Грамматика / Фразы",
@@ -11977,7 +11977,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Rooms (revision)"
+      "There's a… · There are… · There isn't a… · There aren't any… · plants · Come in."
      ],
      [
       "Грамматика / Фразы",
@@ -12007,7 +12007,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "haunted house · ghost · witch · skeleton · scared · sofa · armchair · mirror"
      ],
      [
       "Грамматика / Фразы",
@@ -12037,7 +12037,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Objects: watch, phone, tablet, keys, glasses, umbrella + possessive pronouns mine/yours/his/hers"
+      "camera · clock · radio · box · phone · watch · Whose is this? · mine · yours · hers"
      ],
      [
       "Грамматика / Фразы",
@@ -12127,7 +12127,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places in a town (урок 55): baker's, chemist's, car park, bus station, train station, bank, post office, museum, park, police station"
+      "baker's · fire station · police station · car park · bank · post office · chemist's · bus station · train station · museum · town"
      ],
      [
       "Грамматика / Фразы",
@@ -12157,7 +12157,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Places (revision)"
+      "Is there a…? · Yes, there is. · No, there isn't. · Are there any…? · cinema · dinosaur"
      ],
      [
       "Грамматика / Фразы",
@@ -12187,7 +12187,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "dark · film · Remember! · in front of · near here · It's this way. · next to · hungry"
      ],
      [
       "Грамматика / Фразы",
@@ -12217,7 +12217,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Directions: turn left/right, go straight on, go past, take the first/second turning"
+      "go straight on · turn left · turn right · from here to there · How do I get…? · Which way?"
      ],
      [
       "Грамматика / Фразы",
@@ -12307,7 +12307,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday places: circus, theme park, chocolate factory, water park, castle, farm, beach, mountains, city, island"
+      "castle · circus · science museum · water park · funfair · chocolate factory · aquarium · sports centre · safari park · theatre · on holiday · dolphins"
      ],
      [
       "Грамматика / Фразы",
@@ -12337,7 +12337,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Holiday places (revision)"
+      "Where were you? · yesterday · I was at… · Lucky you! · Fantastic!"
      ],
      [
       "Грамматика / Фразы",
@@ -12367,7 +12367,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Story language in context"
+      "magic trip · summer holidays · I'm bored. · Me too. · tower · brilliant · That was fun! · We were at…"
      ],
      [
       "Грамматика / Фразы",
@@ -12397,7 +12397,7 @@ window.PROGRAMS = {
      ],
      [
       "Лексика",
-      "Irregular plural nouns (урок 65): man/men, woman/women, child/children + Who's that? / Who are those?"
+      "man · men · woman · women · child · children · Who's that? · Who are those…? · aunt · uncle"
      ],
      [
       "Грамматика / Фразы",
