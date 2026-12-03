@@ -28285,12 +28285,12 @@ window.PROGRAMS = {
     "n": 3,
     "week": "07.09–13.09",
     "type": "L3 Story",
-    "title": "L3 Story · «Welcome!»",
+    "title": "L3 Story · «Hurry up, Mummy!»",
     "unit": "Юнит 1 Hello",
     "fields": [
      [
       "Тема урока (Mimi's Wheel 3)",
-      "L3 Story · «Welcome!»"
+      "L3 Story · «Hurry up, Mummy!»"
      ],
      [
       "Лексика Mimi's",
