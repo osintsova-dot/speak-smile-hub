@@ -59,7 +59,9 @@
       var nm = txt(cSt.querySelector('.nm')) || txt(cSt), zone = txt(cSt.querySelector('.zone')), w = what(cFl), mat = txt(cMat);
       var rowText = (txt(cFl) + ' ' + mat + ' ' + nm).toLowerCase(), links = [], had = {};
       [].forEach.call(r.querySelectorAll('a[href]'), function (x) { if (!had[x.href]) { had[x.href] = 1; links.push({ href: x.href, label: cut(txt(x) || 'ссылка', 34) }); } });
-      RL.forEach(function (L) { if (!had[L.href] && L.keys.some(function (k) { return rowText.indexOf(k) >= 0; })) { had[L.href] = 1; links.push(L); } });
+      // «Крестики-нолики» — станция Phonics Hub, а не игра юнита «Крестики»: такое совпадение не считается
+      var rowNoHub = rowText.replace(/крестики-нолики/g, ' ');
+      RL.forEach(function (L) { if (!had[L.href] && L.keys.some(function (k) { return rowNoHub.indexOf(k) >= 0; })) { had[L.href] = 1; links.push(L); } });
       var d = document.createElement('details'); d.className = 'pl-s' + (r.classList.contains('hw') || /🏠/.test(txt(cMin)) ? ' pl-hw' : '');
       d.innerHTML = '<summary><span class="pl-t">' + esc(txt(cMin)) + '</span><span class="pl-h"><b class="pl-n">' + esc(nm) + '</b>' + (zone ? '<i class="pl-z">' + esc(zone) + '</i>' : '') + '</span>'
         + (w ? '<span class="pl-w">' + esc(w) + '</span>' : '')
