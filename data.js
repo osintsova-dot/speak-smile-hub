@@ -882,7 +882,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "they, their"
+      "by, you, your"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -916,7 +916,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "made, does"
+      "by, you, your"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -950,7 +950,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "always, upon"
+      "come, some, said"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -984,7 +984,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "would, put"
+      "come, some, said"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -1018,7 +1018,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "right, goes"
+      "here, there, they"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -1052,7 +1052,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "also, of"
+      "here, there, they"
      ]
     ],
     "sec": "Unit 4 Fantastic food!"
@@ -1086,7 +1086,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "eight, every"
+      "go, no, so"
      ]
     ],
     "sec": "РЕЗЕРВ 1 / Повторение (до каникул)"
@@ -1120,7 +1120,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "mother, father"
+      "go, no, so"
      ]
     ],
     "sec": "РЕЗЕРВ 1 / Повторение (до каникул)"
@@ -1154,7 +1154,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "love, another"
+      "made, their"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1188,7 +1188,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Red"
+      "made, their"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1222,7 +1222,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Yellow"
+      "does, put"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1256,7 +1256,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Green"
+      "does, put"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1290,7 +1290,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Brown"
+      "saw, two"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1324,7 +1324,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "once, upon"
+      "saw, two"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1358,7 +1358,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "always, made"
+      "four, goes"
      ]
     ],
     "sec": "Unit 5 Fun on the farm"
@@ -1392,7 +1392,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "does, their"
+      "four, goes"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1426,7 +1426,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "they, eight"
+      "once, upon"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1460,7 +1460,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "of, also"
+      "once, upon"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1494,7 +1494,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "every, mother"
+      "always, who"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1528,7 +1528,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "father, after"
+      "always, who"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1562,7 +1562,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "cover, love"
+      "work, water"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1596,7 +1596,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Red"
+      "work, water"
      ]
     ],
     "sec": "Unit 6 A day in the park"
@@ -1630,7 +1630,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Yellow"
+      "many, people"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1664,7 +1664,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Green"
+      "many, people"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1698,7 +1698,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Brown"
+      "other, were"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1732,7 +1732,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Все цвета"
+      "other, were"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1763,6 +1763,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ew · aw · au (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "school, friend"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1793,6 +1797,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ew · aw · au (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "school, friend"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1823,6 +1831,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: soft c · soft g (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "because, every, giant"
      ]
     ],
     "sec": "Unit 7 Let's explore my town!"
@@ -1853,6 +1865,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: soft c · soft g (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "because, every, giant"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1883,6 +1899,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "mother, father"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1913,6 +1933,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "mother, father"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1943,6 +1967,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: al = /ол/ (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "any, more"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -1973,6 +2001,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: al = /ол/ (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "any, more"
      ]
     ],
     "sec": "Unit 8 Camping fun!"
@@ -29092,7 +29124,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "they, their"
+      "by, you, your"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29126,7 +29158,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "made, does"
+      "by, you, your"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29160,7 +29192,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "always, upon"
+      "come, some, said"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29194,7 +29226,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "would, put"
+      "come, some, said"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29228,7 +29260,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "right, goes"
+      "here, there, they"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29262,7 +29294,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "also, of"
+      "here, there, they"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29296,7 +29328,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "eight, every"
+      "go, no, so"
      ]
     ],
     "sec": "Юнит 4 Wild animals"
@@ -29330,7 +29362,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "mother, father"
+      "go, no, so"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29364,7 +29396,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "love, another"
+      "made, their"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29398,7 +29430,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Red"
+      "made, their"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29432,7 +29464,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Yellow"
+      "does, put"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29466,7 +29498,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Green"
+      "does, put"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29500,7 +29532,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Brown"
+      "saw, two"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29534,7 +29566,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "once, upon"
+      "saw, two"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29568,7 +29600,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "always, made"
+      "four, goes"
      ]
     ],
     "sec": "Юнит 5 Daily routines"
@@ -29602,7 +29634,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "does, their"
+      "four, goes"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29636,7 +29668,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "they, eight"
+      "once, upon"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29670,7 +29702,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "of, also"
+      "once, upon"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29704,7 +29736,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "every, mother"
+      "always, who"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29738,7 +29770,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "father, after"
+      "always, who"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29768,7 +29800,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "cover, love"
+      "work, water"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29802,7 +29834,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Red"
+      "work, water"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29836,7 +29868,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Yellow"
+      "many, people"
      ]
     ],
     "sec": "Юнит 6 Meals"
@@ -29870,7 +29902,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Green"
+      "many, people"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -29904,7 +29936,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Повт. Brown"
+      "other, were"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -29938,7 +29970,7 @@ window.PROGRAMS = {
      ],
      [
       "Tricky words",
-      "Все цвета"
+      "other, were"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -29969,6 +30001,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ew · aw · au (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "school, friend"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -29999,6 +30035,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ew · aw · au (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "school, friend"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30029,6 +30069,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: soft c · soft g (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "because, every, giant"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30059,6 +30103,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: soft c · soft g (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "because, every, giant"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30089,6 +30137,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "mother, father"
      ]
     ],
     "sec": "Юнит 7 Town"
@@ -30119,6 +30171,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: ph = /ф/ (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "mother, father"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30149,6 +30205,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: al = /ол/ (Часть 4 · Разные написания) — (a) первое знакомство"
+     ],
+     [
+      "Tricky words",
+      "any, more"
      ]
     ],
     "sec": "Юнит 8 Music"
@@ -30179,6 +30239,10 @@ window.PROGRAMS = {
      [
       "Фокус Phonics Hero",
       "Phonics: al = /ол/ (Часть 4 · Разные написания) — (b) закрепление"
+     ],
+     [
+      "Tricky words",
+      "any, more"
      ]
     ],
     "sec": "Юнит 8 Music"
