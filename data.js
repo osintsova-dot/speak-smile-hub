@@ -9088,7 +9088,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Genki «Let's make a monster!» → числа + части тела. She has / He has. Guess who? game."
+      "Genki «Let's make a monster!» → числа + части тела. She has / He has. Guess who? game. СЕМЬЯ: Genki «Baby Monkey Family» (family, mum, dad, sister, brother, grandma, grandpa, baby). Описываем семью по фото: This is my mum. She's got long hair. / My brother has got blue eyes."
      ],
      [
       "Фокус Phonics Hero",
@@ -9122,7 +9122,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Review exercises."
+      "Review exercises. Семейное дерево: рисуем и рассказываем. This is my (dad). He's got (short hair)."
      ],
      [
       "Фокус Phonics Hero",
@@ -9632,7 +9632,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Prepositions. Where's/Where are? Grammar box."
+      "Prepositions. Where's/Where are? Grammar box. ДОМ: карточки комнат (kitchen, bedroom, bathroom, living room). Where's mum? / She's in the kitchen. Игра с семьёй из Unit 3: прячем фигурки по комнатам."
      ],
      [
       "Фокус Phonics Hero",
@@ -9734,7 +9734,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Review exercises."
+      "Review exercises. Рисуем свой дом и «расселяем» семью: Where's dad? / He's in the (bedroom)."
      ],
      [
       "Фокус Phonics Hero",
@@ -9832,7 +9832,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "There is/are. Grammar box. Town survey."
+      "There is/are. Grammar box. Town survey. ДОМ: house, home, door, window. There's a kitchen in my house. / There are two bedrooms."
      ],
      [
       "Фокус Phonics Hero",
@@ -9982,7 +9982,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Genki «What do you want to do?» (I want to eat/drink/read/sleep/sing/cook/dance/stop). GMF1 Vocabulary song. Clothes chant."
+      "Genki «What do you want to do?» (I want to eat/drink/read/sleep/sing/cook/dance/stop). Genki «Summer Clothes» (T-shirt, shorts, sandals, dress, cap, take off): песня, put on / take off. Добавить слова: jacket, jeans, socks. GMF1 Vocabulary song. Clothes chant."
      ],
      [
       "Фокус Phonics Hero",
@@ -10102,7 +10102,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Review exercises."
+      "Review exercises. Genki «Winter Clothes» (hat, scarf, gloves, coat, boots, put on): песня и dress-up эстафета вместе с «Summer Clothes». What are you wearing? / I'm wearing…"
      ],
      [
       "Фокус Phonics Hero",
