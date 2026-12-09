@@ -9088,7 +9088,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Genki «Let's make a monster!» → числа + части тела. She has / He has. Guess who? game. СЕМЬЯ: Genki «Baby Monkey Family» (family, mum, dad, sister, brother, grandma, grandpa, baby). Описываем семью по фото: This is my mum. She's got long hair. / My brother has got blue eyes."
+      "Genki «Baby Monkey Family» (family, mum, dad, sister, brother, grandma, grandpa, baby). Описываем семью по фото: This is my mum. She's got long hair. / My brother has got blue eyes. She has / He has. Guess who? game — угадай, кто из семьи."
      ],
      [
       "Фокус Phonics Hero",
