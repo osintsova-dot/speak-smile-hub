@@ -126,7 +126,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Genki «May I borrow your…?» (stapler, glue, eraser, brush, tape, pencil sharpener). GMF1 Vocabulary song. Stickers."
+      "Genki «May I borrow your…?» (stapler, glue, eraser, brush, tape, pencil sharpener). GMF1 Vocabulary song. Stickers. Spelling game: How do you spell (pencil)? / P-E-N-C-I-L. Доп. слова: keyboard, tablet, classmate, spell."
      ],
      [
       "Фокус Phonics Hero",
@@ -228,7 +228,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "More objects. Prepositions game. Put it in/on/under."
+      "More objects. Prepositions game. Put it in/on/under. Цепочка инструкций: Put the book on the shelf. — OK! — What now? Доп. слово: armchair."
      ],
      [
       "Фокус Phonics Hero",
@@ -1928,7 +1928,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Story: listen, read, act out. Camping context."
+      "Story: listen, read, act out. Camping context. По модели What a pity! из истории: What a good dog! / What a big lake! — реагируем на картинки."
      ],
      [
       "Фокус Phonics Hero",
@@ -1996,7 +1996,7 @@ window.PROGRAMS = {
      ],
      [
       "Виды деятельности",
-      "Phonics v drill. Culture: camping. Literacy: diary."
+      "Phonics v drill. Culture: camping. Literacy: diary. Перед чтением: This is a story about camping. / a story about riding a horse — дети называют, о чём история."
      ],
      [
       "Фокус Phonics Hero",
