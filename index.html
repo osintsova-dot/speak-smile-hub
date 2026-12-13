@@ -76,6 +76,13 @@ main{padding:14px 12px 50px;max-width:760px;margin:0 auto}
 .planbar{background:var(--p);color:#fff;display:flex;align-items:center;gap:10px;padding:10px 14px;flex-shrink:0}
 .planbar b{font-size:14px;font-weight:800;flex:1}
 .planbar button{background:rgba(255,255,255,.18);color:#fff;border:none;border-radius:8px;padding:8px 14px;font-size:14px;font-weight:700;cursor:pointer}
+.slidesbtn.lineup,#planlineup{background:#F5C842;color:#321B57;box-shadow:none}
+#planlineup{border-radius:8px;padding:8px 14px;font-size:14px;font-weight:800;text-decoration:none;white-space:nowrap}
+@media(max-width:600px){
+  #planview .planbar{gap:6px;padding:7px 8px;justify-content:space-between;flex-wrap:wrap}
+  #planview .planbar b,#planopen span{display:none}
+  #planview .planbar button,#planlineup{font-size:13px;padding:12px 8px;line-height:20px}
+}
 #planframe{flex:1;width:100%;border:none;background:#fff}
 footer{text-align:center;color:var(--muted);font-size:11px;padding:0 12px 30px}
 /* раздел «Программы» */
@@ -155,15 +162,16 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:0 12px 30px}
 <div id="planview">
   <div class="planbar">
     <b>📋 План урока</b>
-    <button id="planopen">Открыть в новой вкладке ↗</button>
+    <a id="planlineup" target="_blank" rel="noopener noreferrer" hidden>Line Up ↗</a>
+    <button id="planopen" aria-label="Открыть в новой вкладке">Открыть<span> в новой вкладке</span> ↗</button>
     <button id="planclose">Закрыть ✕</button>
   </div>
   <iframe id="planframe" src="about:blank" title="План урока"></iframe>
 </div>
 
-<script src="data.js?v=152"></script>
-<script src="plans.js?v=152"></script>
-<script src="app.js?v=152"></script>
+<script src="data.js?v=178"></script>
+<script src="plans.js?v=178"></script>
+<script src="app.js?v=178"></script>
 <script>
 document.getElementById("planclose").addEventListener("click", closePlan);
 document.getElementById("planopen").addEventListener("click", ()=>{

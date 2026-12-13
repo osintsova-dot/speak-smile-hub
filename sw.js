@@ -5,8 +5,8 @@
 // обновлении один файл не докачался (data.js весит под мегабайт — на мобильной
 // сети это обычное дело), приложение оставалось с разъехавшимися версиями и
 // не рисовало ни фильтров, ни карточек.
-const CACHE = "ss-hub-v177";
-const ASSETS = ["./", "./index.html", "./app.js", "./data.js", "./plans.js",
+const CACHE = "ss-hub-v178";
+const ASSETS = ["./", "./index.html", "./app.js?v=178", "./data.js?v=178", "./plans.js?v=178",
                 "./journal.html", "./journal-data.js", "./access.html",
                 "./manifest.webmanifest", "./icon.svg"];
 

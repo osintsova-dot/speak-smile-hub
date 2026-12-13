@@ -264,6 +264,30 @@ function slidesBtnHtml(program, key){
   return u ? `<a class="slidesbtn" href="${u}" target="_blank" rel="noopener">🖥 Слайды на проектор</a>` : "";
 }
 
+// В показ передаём только уровень и границу пройденных тем, без сведений о группе.
+function lineupUrl(program, L){
+  const course = /^GMF([1-4])(zero)?$/.exec(program);
+  if (!course || (course[2] && +course[1] > 2)) return null;
+  const url = "https://speakandsmile.online/lineup/?level=" + course[1];
+  if (!L) return url;
+
+  const section = lesson => (lesson.unit || lesson.sec || "").trim();
+  const unitOf = lesson => /^(?:Unit\s*([1-9])\b|Starter\b)/i.exec(section(lesson));
+  let unit = unitOf(L);
+  // Резерв и итоговые занятия повторяют последний юнит. Вводные Genki пропускаем.
+  if (!unit && /^(?:Резерв|Final test|Speaking)/i.test(section(L))){
+    for (const prior of window.PROGRAMS[program].lessons){
+      if (prior.n >= L.n) break;
+      unit = unitOf(prior) || unit;
+    }
+  }
+  return unit ? url + "&unit=" + (unit[1] || "0") : null;
+}
+function lineupBtnHtml(program, L){
+  const url = lineupUrl(program, L);
+  return url ? `<a class="${L ? "slidesbtn" : "toolbtn"} lineup" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Line Up на экране ↗</a>` : "";
+}
+
 // Возвращает ключ (напр. "GMF1-U2-L1"), только если такой план реально есть в window.PLANS.
 // Парные линии одного курса: слева — посильнее, справа — с нуля.
 // Группы часто набираются смешанными, поэтому учитель выбирает вариант плана сам.
@@ -397,7 +421,15 @@ function planKeyFor(program, L){
 }
 
 // Оверлей с планом урока (iframe — у плана свой CSS/тёмная тема, изолируем).
-function openPlan(key){
+function openPlan(key, button){
+  // Обе версии плана используют юнит текущей карточки.
+  const link = document.getElementById("planlineup");
+  if (link){
+    const source = button?.closest(".detail")?.querySelector("a.lineup");
+    link.hidden = !source;
+    if (source) link.href = source.href;
+    else link.removeAttribute("href");
+  }
   const ov = document.getElementById("planview");
   const fr = document.getElementById("planframe");
   fr.src = `plans/${key}.html`;
@@ -479,7 +511,7 @@ function render(){
               <div class="unit">${esc(L.sec)}</div>`;
       const fields = L.fields || [];
       const planKey = planKeyFor(g.program, L);
-      const planBtn = planButtonsHtml(g.program, L) + slidesBtnHtml(g.program, planKey);
+      const planBtn = planButtonsHtml(g.program, L) + slidesBtnHtml(g.program, planKey) + lineupBtnHtml(g.program, L);
       const remind = reminderHtml(g.program, L, g.name);
       body = `<div class="detail">` + remind + planBtn + fields.map(([lab,val])=>`
         <div class="field">
@@ -539,7 +571,7 @@ function render(){
   });
   // открыть план урока
   root.querySelectorAll(".planbtn").forEach(b=>{
-    b.addEventListener("click", e=>{ e.stopPropagation(); openPlan(b.dataset.plan); });
+    b.addEventListener("click", e=>{ e.stopPropagation(); openPlan(b.dataset.plan, b); });
   });
   // копирование
   root.querySelectorAll(".copy").forEach(b=>{
@@ -676,6 +708,8 @@ function renderProgLessons(prog){
   if (REPORTS[prog]) tools.push(`<a class="toolbtn" href="${REPORTS[prog]}" target="_blank" rel="noopener">📊 Генератор отчётов ↗</a>`);
   if (LETTERS[prog]) tools.push(`<a class="toolbtn" href="${LETTERS[prog]}" target="_blank" rel="noopener">📩 Письма родителям ↗</a>`);
   if (JOURNALS[prog]) tools.push(`<a class="toolbtn" href="${JOURNALS[prog]}" target="_blank" rel="noopener">🖨 Журнал (печать) ↗</a>`);
+  const lineup = lineupBtnHtml(prog);
+  if (lineup) tools.push(lineup);
   if (tools.length) html += `<div class="progtools">${tools.join("")}</div>`;
   (P.lessons||[]).forEach(L => {
     const sec = L.sec || "";
@@ -684,7 +718,7 @@ function renderProgLessons(prog){
     const planBtn = (key
       ? planButtonsHtml(prog, L)
       : `<div class="unit" style="margin-top:10px">план не создан (резерв/тест/устный)</div>`)
-      + slidesBtnHtml(prog, key);
+      + slidesBtnHtml(prog, key) + lineupBtnHtml(prog, L);
     const remind = reminderHtml(prog, L);
     const fields = (L.fields||[]).map(f => `<div class="field"><div class="flabel">${esc(f[0])}</div><div class="frow"><div class="fval">${esc(f[1])}</div><button class="copy" data-copy="${esc(f[1])}">📋</button></div></div>`).join("");
     html += `<div class="card"><div class="cardhead"><div class="time">${L.n}</div><div><div class="title">${esc(L.title||"")}</div><div class="unit">${esc(L.type||"")}</div></div><div class="arrow">›</div></div><div class="detail">${remind}${fields}${planBtn}</div></div>`;
@@ -692,7 +726,7 @@ function renderProgLessons(prog){
   b.innerHTML = html || '<div class="empty">Нет уроков</div>';
   b.scrollTop = 0;
   b.querySelectorAll(".cardhead").forEach(h => h.addEventListener("click", () => h.parentElement.classList.toggle("open")));
-  b.querySelectorAll(".planbtn").forEach(x => x.addEventListener("click", e => { e.stopPropagation(); openPlan(x.dataset.plan); }));
+  b.querySelectorAll(".planbtn").forEach(x => x.addEventListener("click", e => { e.stopPropagation(); openPlan(x.dataset.plan, x); }));
   b.querySelectorAll(".copy").forEach(x => x.addEventListener("click", async e => {
     e.stopPropagation();
     try { await navigator.clipboard.writeText(x.dataset.copy); } catch(_){}
