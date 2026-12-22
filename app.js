@@ -84,6 +84,37 @@ function lessonForGroup(g, date){
   if (date < SCHOOL_START || date > YEAR_END) return {status:"offyear"};
   const prog = window.PROGRAMS[g.program];
   if (!prog) return {status:"noktp"};
+  // Mimi 3 · согласованный календарь до конца января. Нумерацию учебника сохраняем.
+  if (g.program === "MW3" && g.name === "Mimi 3") {
+    const day = iso(date);
+    const byNumber = n => prog.lessons.find(row => row.n === n);
+    if (day === "2026-12-22") {
+      const review = byNumber(32);
+      return {status:"ok", prog, lesson:{...review, type:"L7 Review", title:"Wild animals · повторение",
+        fields:review.fields.map(([label,value]) => [label,
+          label.startsWith("Тема урока") ? "Wild animals · повторение" :
+          label === "Виды деятельности" ? "Угадай животное по описанию. На выходе — назови животное, опиши другое и задай вопрос What’s that?" :
+          label === "Фокус Phonics Hero" ? "er и ar вместе" : value])}};
+    }
+    if (day === "2026-12-24") {
+      return {status:"ok", prog, lesson:{n:"★",week:"21.12–27.12",type:"Christmas",title:"Christmas",
+        unit:"Christmas",sec:"Праздничное занятие",fields:[["Тема урока","Christmas"],["Виды деятельности","Рождественские игры и песни. Merry Christmas!"]]}};
+    }
+    // Обе карточки плана доступны до решения по датам, без сдвига февраля.
+    if (day === "2027-02-02") {
+      const project=byNumber(40);
+      return {status:"ok", prog, lesson:{...project, mimiReview:true}};
+    }
+    const dates = ["2027-01-12","2027-01-14","2027-01-19","2027-01-21","2027-01-26","2027-01-28"];
+    const pos = dates.indexOf(day);
+    if (pos >= 0) {
+      const lesson = byNumber(33+pos), slot = byNumber(34+pos);
+      const phonics = slot.fields.find(([label]) => label === "Фокус Phonics Hero");
+      return {status:"ok", prog, lesson:{...lesson,week:slot.week,
+        fields:lesson.fields.map(row => row[0] === "Фокус Phonics Hero" && phonics ?
+          [row[0],(pos===0 ? "Повторение до er и ar включительно. " : "") + phonics[1]] : row)}};
+    }
+  }
   if (g.since){ // группа стартовала позже: урок = номер занятия этой группы с даты старта (без каникул)
     const s = mkDate(g.since); if (date < s) return {status:"nolesson"};
     if (!g.days.some(x=>x.d===date.getDay())) return {status:"nolesson"};
@@ -303,6 +334,10 @@ function pairedPrograms(program) {
 
 // Две кнопки, если у урока есть план и в сильной, и в слабой линии
 function planButtonsHtml(program, L) {
+  if (program === "MW3" && L.mimiReview && L.n === 40 && window.PLANS?.["MW3-U5-L7"] && window.PLANS?.["MW3-U5-L8"]) {
+    return `<div class="planpair"><button class="planbtn" data-plan="MW3-U5-L7">Повторение · № 39</button>
+      <button class="planbtn alt" data-plan="MW3-U5-L8">Проект · № 40</button></div>`;
+  }
   if (L.zh) return `<div class="planpair" style="margin-top:12px">
       <a class="zhbtn" href="${ZH_BASE}${encodeURIComponent(L.zh)}/?t=laoshi2026" target="_blank" rel="noopener">🀄 Урок в приложении</a>
       <a class="zhbtn alt" href="${ZH_BASE}slides/?l=${encodeURIComponent(L.zh)}&t=laoshi2026" target="_blank" rel="noopener">🖥 Слайды</a>
