@@ -100,10 +100,16 @@ function lessonForGroup(g, date){
       return {status:"ok", prog, lesson:{n:"★",week:"21.12–27.12",type:"Christmas",title:"Christmas",
         unit:"Christmas",sec:"Праздничное занятие",fields:[["Тема урока","Christmas"],["Виды деятельности","Рождественские игры и песни. Merry Christmas!"]]}};
     }
-    // Обе карточки плана доступны до решения по датам, без сдвига февраля.
+    // Один урок по решению школы. Сохраняем номер проекта и дату следующего юнита.
     if (day === "2027-02-02") {
-      const project=byNumber(40);
-      return {status:"ok", prog, lesson:{...project, mimiReview:true}};
+      const project = byNumber(40);
+      if (project) {
+        const title = "Daily routines · повторение и проект";
+        const fields = project.fields.map(([label, value]) => [label,
+          label.startsWith("Тема урока") ? title :
+          label === "Виды деятельности" ? "Сначала игра на повторение действий, затем книжка-раскладушка My daily routines и рассказ о своём дне." : value]);
+        return {status:"ok", prog, lesson:{...project, type:"L7 + L8", title, fields, mimiReview:true}};
+      }
     }
     const dates = ["2027-01-12","2027-01-14","2027-01-19","2027-01-21","2027-01-26","2027-01-28"];
     const pos = dates.indexOf(day);
@@ -334,10 +340,6 @@ function pairedPrograms(program) {
 
 // Две кнопки, если у урока есть план и в сильной, и в слабой линии
 function planButtonsHtml(program, L) {
-  if (program === "MW3" && L.mimiReview && L.n === 40 && window.PLANS?.["MW3-U5-L7"] && window.PLANS?.["MW3-U5-L8"]) {
-    return `<div class="planpair"><button class="planbtn" data-plan="MW3-U5-L7">Повторение · № 39</button>
-      <button class="planbtn alt" data-plan="MW3-U5-L8">Проект · № 40</button></div>`;
-  }
   if (L.zh) return `<div class="planpair" style="margin-top:12px">
       <a class="zhbtn" href="${ZH_BASE}${encodeURIComponent(L.zh)}/?t=laoshi2026" target="_blank" rel="noopener">🀄 Урок в приложении</a>
       <a class="zhbtn alt" href="${ZH_BASE}slides/?l=${encodeURIComponent(L.zh)}&t=laoshi2026" target="_blank" rel="noopener">🖥 Слайды</a>
@@ -359,6 +361,7 @@ function planButtonsHtml(program, L) {
 }
 
 function planKeyFor(program, L){
+  if (program === "MW3" && L.mimiReview && L.n === 40) return "MW3-U5-L7-L8";
   if (!window.PLANS) return null;
   const src = L.unit || L.sec || "";
   // Get Involved: пары нумеруются сквозняком 1–72, план = <prog>-<Блок>-P<№ пары внутри блока>
